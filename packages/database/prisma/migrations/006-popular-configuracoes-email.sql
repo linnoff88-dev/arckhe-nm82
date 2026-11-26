@@ -12,9 +12,9 @@ INSERT INTO configuracoes_email (chave, valor, tipo, descricao, grupo) VALUES
 
 -- Configurações de Remetente
 INSERT INTO configuracoes_email (chave, valor, tipo, descricao, grupo) VALUES
-('remetente_nome', 'INEMA.VIP', 'string', 'Nome que aparece como remetente dos emails', 'remetente'),
-('remetente_email', 'inematds@gmail.com', 'string', 'Email que aparece como remetente', 'remetente'),
-('remetente_reply_to', 'inematds@gmail.com', 'string', 'Email para respostas (Reply-To)', 'remetente');
+('remetente_nome', 'ARCKHÉ.VIP', 'string', 'Nome que aparece como remetente dos emails', 'remetente'),
+('remetente_email', 'linnoff88-dev@gmail.com', 'string', 'Email que aparece como remetente', 'remetente'),
+('remetente_reply_to', 'linnoff88-dev@gmail.com', 'string', 'Email para respostas (Reply-To)', 'remetente');
 
 -- Configurações de Limites e Segurança
 INSERT INTO configuracoes_email (chave, valor, tipo, descricao, grupo) VALUES
@@ -44,7 +44,7 @@ INSERT INTO configuracoes_email (chave, valor, tipo, descricao, grupo) VALUES
 -- Link de Convite
 INSERT INTO configuracoes_email (chave, valor, tipo, descricao, grupo) VALUES
 ('url_convite_base', 'http://localhost:3000/convite', 'string', 'URL base para página de convite', 'geral'),
-('telegram_bot_link', 'https://t.me/INEMAMembroBot?start=', 'string', 'Link do bot do Telegram', 'geral');
+('telegram_bot_link', 'https://t.me/ARCKHÉMembroBot?start=', 'string', 'Link do bot do Telegram', 'geral');
 
 -- Mensagem de sucesso
 DO $$

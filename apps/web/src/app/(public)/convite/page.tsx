@@ -86,8 +86,8 @@ export default function ConvitePage() {
         {/* Imagem do convite */}
         <div className="mb-6">
           <Image
-            src="/conviteinema.png"
-            alt="Convite INEMA.VIP"
+            src="/conviteARCKHÉ.png"
+            alt="Convite ARCKHÉ.VIP"
             width={480}
             height={270}
             className="w-full rounded-xl"
@@ -97,7 +97,7 @@ export default function ConvitePage() {
 
         {/* Título */}
         <h1 className="text-3xl font-bold text-yellow-400 text-center mb-4">
-          Bem-vindo à INEMA.VIP
+          Bem-vindo à ARCKHÉ.VIP
         </h1>
 
         {/* Texto introdutório */}

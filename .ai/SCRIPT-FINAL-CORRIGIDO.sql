@@ -1,7 +1,7 @@
 -- ========================================
 -- 🎯 SCRIPT CORRIGIDO - PRONTO PARA EXECUTAR
 -- ========================================
--- Email: inemanm82@gmail.com
+-- Email: ARCKHÉnm82@gmail.com
 -- Copie TUDO e cole no Supabase SQL Editor
 -- ========================================
 
@@ -15,7 +15,7 @@ DROP POLICY IF EXISTS "Users can read own roles" ON user_roles;
 
 -- PASSO 2: Tornar você ADMIN
 DELETE FROM user_roles
-WHERE user_id = (SELECT id::text FROM auth.users WHERE email = 'inemanm82@gmail.com');
+WHERE user_id = (SELECT id::text FROM auth.users WHERE email = 'ARCKHÉnm82@gmail.com');
 
 INSERT INTO user_roles (id, user_id, role, created_at)
 SELECT
@@ -24,7 +24,7 @@ SELECT
   'ADMIN',
   NOW()
 FROM auth.users
-WHERE email = 'inemanm82@gmail.com';
+WHERE email = 'ARCKHÉnm82@gmail.com';
 
 -- PASSO 3: Criar tabelas de email
 CREATE TABLE IF NOT EXISTS email_templates (
@@ -94,7 +94,7 @@ BEGIN
   SELECT ur.role::TEXT, au.email INTO v_role, v_email
   FROM user_roles ur
   JOIN auth.users au ON au.id::text = ur.user_id
-  WHERE au.email = 'inemanm82@gmail.com';
+  WHERE au.email = 'ARCKHÉnm82@gmail.com';
 
   -- Contar templates
   SELECT COUNT(*) INTO v_templates FROM email_templates;
@@ -127,4 +127,4 @@ SELECT
   (SELECT COUNT(*) FROM configuracoes_email) as total_configs
 FROM user_roles ur
 JOIN auth.users au ON au.id::text = ur.user_id
-WHERE au.email = 'inemanm82@gmail.com';
+WHERE au.email = 'ARCKHÉnm82@gmail.com';

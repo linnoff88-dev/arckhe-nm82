@@ -315,7 +315,7 @@ async function processarAprovacao(afiliado: any): Promise<ResultadoProcessamento
   await incrementarConvitesUsados(afiliado.padrinhoId);
 
   // 4. Buscar link do telegram
-  const telegramLink = await buscarConfiguracao('telegram_bot_link') || 'https://t.me/INEMAMembroBot?start=';
+  const telegramLink = await buscarConfiguracao('telegram_bot_link') || 'https://t.me/ARCKHÉMembroBot?start=';
 
   // 5. Enviar email para afiliado
   await enviarEmailPorTemplate({

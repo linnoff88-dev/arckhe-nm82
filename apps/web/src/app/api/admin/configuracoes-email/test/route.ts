@@ -63,10 +63,10 @@ export async function POST(request: NextRequest) {
       });
 
       await transporter.sendMail({
-        from: `"${configMap.remetente_nome || 'INEMA.VIP'}" <${configMap.remetente_email || configMap.smtp_user}>`,
+        from: `"${configMap.remetente_nome || 'ARCKHÉ.VIP'}" <${configMap.remetente_email || configMap.smtp_user}>`,
         to: email,
-        subject: '✅ Teste de Configuraçêo SMTP - INEMA.VIP',
-        text: `Olá!\n\nEste é um email de teste para verificar se as configurações SMTP estêo funcionando corretamente.\n\nSe você recebeu este email, significa que:\n✅ Servidor SMTP está configurado corretamente\n✅ Credenciais de autenticaçêo estêo válidas\n✅ O sistema pode enviar emails\n\nData/Hora: ${new Date().toLocaleString('pt-BR')}\n\nINEMA.VIP - Sistema de Gestêo`,
+        subject: '✅ Teste de Configuraçêo SMTP - ARCKHÉ.VIP',
+        text: `Olá!\n\nEste é um email de teste para verificar se as configurações SMTP estêo funcionando corretamente.\n\nSe você recebeu este email, significa que:\n✅ Servidor SMTP está configurado corretamente\n✅ Credenciais de autenticaçêo estêo válidas\n✅ O sistema pode enviar emails\n\nData/Hora: ${new Date().toLocaleString('pt-BR')}\n\nARCKHÉ.VIP - Sistema de Gestêo`,
         html: `
           <h2>✅ Teste de Configuraçêo SMTP</h2>
           <p>Olá!</p>
@@ -79,7 +79,7 @@ export async function POST(request: NextRequest) {
           </ul>
           <p><small>Data/Hora: ${new Date().toLocaleString('pt-BR')}</small></p>
           <hr>
-          <p><strong>INEMA.VIP</strong> - Sistema de Gestêo</p>
+          <p><strong>ARCKHÉ.VIP</strong> - Sistema de Gestêo</p>
         `,
       });
     }

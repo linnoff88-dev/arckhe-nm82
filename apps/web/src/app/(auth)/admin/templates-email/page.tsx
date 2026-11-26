@@ -321,8 +321,8 @@ export default function TemplatesEmailPage() {
               <div className="p-4 bg-gray-50 rounded-lg border">
                 <div className="text-sm text-gray-600 mb-2">De:</div>
                 <div className="font-semibold">
-                  {preview.remetentNome || "INEMA.VIP"} &lt;
-                  {preview.remetenteEmail || "inematds@gmail.com"}&gt;
+                  {preview.remetentNome || "ARCKHÉ.VIP"} &lt;
+                  {preview.remetenteEmail || "linnoff88-dev@gmail.com"}&gt;
                 </div>
               </div>
 

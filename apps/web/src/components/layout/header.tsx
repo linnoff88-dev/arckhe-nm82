@@ -7,7 +7,7 @@ export function Header() {
   // TODO: Get from session when auth is enabled
   const user = {
     name: 'Admin (Dev Mode)',
-    email: 'admin@inema.vip',
+    email: 'admin@ARCKHÉ.vip',
     role: 'ADMIN',
   };
 
@@ -16,7 +16,7 @@ export function Header() {
       <div className="flex h-16 items-center px-6">
         <div className="flex-1">
           <Link href="/dashboard" className="flex items-center space-x-2">
-            <span className="font-bold text-xl text-gray-900">INEMA.VIP</span>
+            <span className="font-bold text-xl text-gray-900">ARCKHÉ.VIP</span>
             <span className="text-sm text-gray-500">Gestêo de Convites</span>
           </Link>
         </div>

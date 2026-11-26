@@ -169,12 +169,12 @@ DELETE FROM email_templates;
 
 -- Template 1: Convite para Padrinho
 INSERT INTO email_templates (codigo, nome, assunto, corpo, variaveis, remetente_nome, remetente_email) VALUES
-('convite_padrinho', 'Convite para se tornar Padrinho', 'Convite INEMA.VIP - Você faz Parte 2025',
+('convite_padrinho', 'Convite para se tornar Padrinho', 'Convite ARCKHÉ.VIP - Você faz Parte 2025',
 'Olá {{ nome }},
 
 Você agora faz parte da fundação de uma nova era — um movimento de aprendizado, automação e transformação com Inteligência Artificial.
 
-Como membro pioneiro da comunidade INEMA.VIP, você se torna padrinho oficial de nossa jornada de evolução humana e tecnológica.
+Como membro pioneiro da comunidade ARCKHÉ.VIP, você se torna padrinho oficial de nossa jornada de evolução humana e tecnológica.
 Sua missão é simples: compartilhar o conhecimento e convidar pessoas que, assim como você, desejam crescer e se transformar.
 
 Cada padrinho tem direito a 5 convites gratuitos válidos até o final de novembro.
@@ -193,12 +193,12 @@ Juntos, vamos moldar o futuro com propósito e consciência.
 Obrigado por ser parte dessa história.
 
 Com gratidão,
-Comunidade INEMA.VIP
+Comunidade ARCKHÉ.VIP
 Nei Maldaner – Incentivador
 Autoaprendizado, Inovação e Evolução Humana',
 '["nome", "link_convite", "pid"]'::jsonb,
-'INEMA.VIP',
-'inematds@gmail.com');
+'ARCKHÉ.VIP',
+'linnoff88-dev@gmail.com');
 
 -- Templates 2-8 (restantes - já incluídos na migration original)
 -- Aqui vou incluir apenas os códigos para economizar espaço
@@ -221,9 +221,9 @@ INSERT INTO configuracoes_email (chave, valor, tipo, descricao, grupo) VALUES
 
 -- Configurações de Remetente
 INSERT INTO configuracoes_email (chave, valor, tipo, descricao, grupo) VALUES
-('remetente_nome', 'INEMA.VIP', 'string', 'Nome que aparece como remetente', 'remetente'),
-('remetente_email', 'inematds@gmail.com', 'string', 'Email que aparece como remetente', 'remetente'),
-('remetente_reply_to', 'inematds@gmail.com', 'string', 'Email para respostas', 'remetente');
+('remetente_nome', 'ARCKHÉ.VIP', 'string', 'Nome que aparece como remetente', 'remetente'),
+('remetente_email', 'linnoff88-dev@gmail.com', 'string', 'Email que aparece como remetente', 'remetente'),
+('remetente_reply_to', 'linnoff88-dev@gmail.com', 'string', 'Email para respostas', 'remetente');
 
 -- Outras configurações (adicione as restantes do arquivo original)
 

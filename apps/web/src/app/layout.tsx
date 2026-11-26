@@ -7,7 +7,7 @@ import { SessionProvider } from '@/components/providers/session-provider';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'nm82 - INEMA.VIP Community Management',
+  title: 'nm82 - ARCKHÉ.VIP Community Management',
   description: 'Sistema Integrado de Gestêo de Comunidade e Marketing de Afiliados',
 };
 

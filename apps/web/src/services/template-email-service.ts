@@ -84,7 +84,7 @@ async function buscarConfiguracoesSMTP(): Promise<ConfiguracaoSMTP> {
     secure: configMap.smtp_secure === 'true',
     user: configMap.smtp_user,
     password: configMap.smtp_password,
-    fromName: configMap.remetente_nome || 'INEMA.VIP',
+    fromName: configMap.remetente_nome || 'ARCKHÉ.VIP',
     fromEmail: configMap.remetente_email || configMap.smtp_user,
   };
 }
