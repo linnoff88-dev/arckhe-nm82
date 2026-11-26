@@ -3,7 +3,7 @@ import { supabaseAdmin } from '@/lib/supabase';
 
 // Listas de nomes e sobrenomes para gerar nomes falsos
 const primeirosNomes = [
-  'João', 'Maria', 'Pedro', 'Ana', 'Carlos', 'Juliana', 'Lucas', 'Fernanda',
+  'Joêo', 'Maria', 'Pedro', 'Ana', 'Carlos', 'Juliana', 'Lucas', 'Fernanda',
   'Rafael', 'Camila', 'Bruno', 'Patricia', 'Rodrigo', 'Amanda', 'Gustavo', 'Beatriz',
   'Felipe', 'Larissa', 'Marcelo', 'Carla', 'André', 'Renata', 'Paulo', 'Mariana',
   'Ricardo', 'Tatiana', 'Diego', 'Gabriela', 'Vitor', 'Aline', 'Thiago', 'Daniela',
@@ -47,7 +47,7 @@ export async function POST() {
     // TEMPORARY: Auth disabled for development
     // In production, add proper auth check here
 
-    console.log('Iniciando anonimização de dados...');
+    console.log('Iniciando anonimizaçêo de dados...');
 
     // 1. Buscar TODAS as pessoas_fisicas em lotes (Supabase limita a 1000 por query)
     let allPessoas: any[] = [];
@@ -135,7 +135,7 @@ export async function POST() {
       console.log(`Progresso: ${Math.min(i + batchSize, pessoas.length)}/${pessoas.length}`);
     }
 
-    console.log('Anonimização concluída!');
+    console.log('Anonimizaçêo concluída!');
 
     return NextResponse.json({
       success: true,

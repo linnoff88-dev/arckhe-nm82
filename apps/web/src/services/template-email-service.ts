@@ -42,7 +42,7 @@ async function buscarTemplate(codigo: string) {
   });
 
   if (!template) {
-    throw new Error(`Template "${codigo}" não encontrado ou inativo`);
+    throw new Error(`Template "${codigo}" nêo encontrado ou inativo`);
   }
 
   return template;
@@ -98,8 +98,8 @@ function substituirVariaveis(texto: string, variaveis: Record<string, any>): str
     if (key in variaveis) {
       return String(variaveis[key]);
     }
-    console.warn(`Variável "${key}" não fornecida para o template`);
-    return match; // Manter o placeholder se não houver valor
+    console.warn(`Variável "${key}" nêo fornecida para o template`);
+    return match; // Manter o placeholder se nêo houver valor
   });
 }
 
@@ -153,7 +153,7 @@ async function registrarLog(params: {
 }
 
 /**
- * FUNÇÃO PRINCIPAL: Enviar email usando template
+ * FUNÇêO PRINCIPAL: Enviar email usando template
  */
 export async function enviarEmailPorTemplate(params: EnviarEmailParams): Promise<boolean> {
   const { templateCodigo, destinatario, variaveis, afiliadoId, padrinhoId } = params;
@@ -239,7 +239,7 @@ export async function enviarEmailPorTemplate(params: EnviarEmailParams): Promise
 }
 
 /**
- * Buscar configuração específica
+ * Buscar configuraçêo específica
  */
 export async function buscarConfiguracao(chave: string): Promise<string | null> {
   const config = await prisma.configuracaoEmail.findUnique({
@@ -249,7 +249,7 @@ export async function buscarConfiguracao(chave: string): Promise<string | null> 
 }
 
 /**
- * Atualizar configuração
+ * Atualizar configuraçêo
  */
 export async function atualizarConfiguracao(chave: string, valor: string): Promise<void> {
   await prisma.configuracaoEmail.update({

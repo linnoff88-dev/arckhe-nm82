@@ -35,8 +35,8 @@ export interface AfiliadoAprovado {
  * Features:
  * - Retry com exponential backoff (1s, 3s, 10s)
  * - Timeout de 5 segundos por tentativa
- * - Notificação de falhas
- * - Integração com n8n webhook
+ * - Notificaçêo de falhas
+ * - Integraçêo com n8n webhook
  */
 export class EmailService {
   private static readonly MAX_RETRIES = 3;
@@ -44,7 +44,7 @@ export class EmailService {
   private static readonly TIMEOUT_MS = 5000;
 
   /**
-   * Envia email de aprovação de afiliado com retry automático
+   * Envia email de aprovaçêo de afiliado com retry automático
    */
   static async sendApprovalEmail(
     afiliado: AfiliadoAprovado,
@@ -53,13 +53,13 @@ export class EmailService {
     const webhookUrl = process.env.N8N_APPROVAL_EMAIL_WEBHOOK_URL;
 
     if (!webhookUrl) {
-      flowLogger.warn('N8N_APPROVAL_EMAIL_WEBHOOK_URL não configurado');
+      flowLogger.warn('N8N_APPROVAL_EMAIL_WEBHOOK_URL nêo configurado');
       return { success: false, error: 'WEBHOOK_NOT_CONFIGURED' };
     }
 
     flowLogger.info(
       { email: '[REDACTED]', codigo: afiliado.codigo },
-      'Iniciando envio de email de aprovação'
+      'Iniciando envio de email de aprovaçêo'
     );
 
     // Tentar enviar com retry
@@ -94,7 +94,7 @@ export class EmailService {
 
         flowLogger.warn(
           { attempt: attempt + 1, status: response.status },
-          'Falha no envio de email - status não OK'
+          'Falha no envio de email - status nêo OK'
         );
       } catch (error: any) {
         flowLogger.warn(
@@ -102,7 +102,7 @@ export class EmailService {
           'Erro ao enviar email'
         );
 
-        // Se não for a última tentativa, aguardar antes de retry
+        // Se nêo for a última tentativa, aguardar antes de retry
         if (attempt < this.MAX_RETRIES - 1) {
           const delay = this.RETRY_DELAYS[attempt];
           flowLogger.info(
@@ -120,14 +120,14 @@ export class EmailService {
       'Falha ao enviar email após todas as tentativas'
     );
 
-    // Criar notificação de falha
+    // Criar notificaçêo de falha
     await this.createFailureNotification(afiliado, flowLogger);
 
     return { success: false, error: 'MAX_RETRIES_EXCEEDED' };
   }
 
   /**
-   * Envia email de rejeição de afiliado
+   * Envia email de rejeiçêo de afiliado
    */
   static async sendRejectionEmail(
     afiliado: { nome: string; email: string },
@@ -137,13 +137,13 @@ export class EmailService {
     const webhookUrl = process.env.N8N_REJECTION_EMAIL_WEBHOOK_URL;
 
     if (!webhookUrl) {
-      flowLogger.warn('N8N_REJECTION_EMAIL_WEBHOOK_URL não configurado');
+      flowLogger.warn('N8N_REJECTION_EMAIL_WEBHOOK_URL nêo configurado');
       return { success: false, error: 'WEBHOOK_NOT_CONFIGURED' };
     }
 
     flowLogger.info(
       { email: '[REDACTED]' },
-      'Enviando email de rejeição'
+      'Enviando email de rejeiçêo'
     );
 
     try {
@@ -163,14 +163,14 @@ export class EmailService {
       });
 
       if (response.ok) {
-        flowLogger.info('Email de rejeição enviado com sucesso');
+        flowLogger.info('Email de rejeiçêo enviado com sucesso');
         return { success: true };
       }
 
-      flowLogger.warn({ status: response.status }, 'Falha no envio de email de rejeição');
+      flowLogger.warn({ status: response.status }, 'Falha no envio de email de rejeiçêo');
       return { success: false, error: 'REQUEST_FAILED' };
     } catch (error: any) {
-      flowLogger.error({ error: error.message }, 'Erro ao enviar email de rejeição');
+      flowLogger.error({ error: error.message }, 'Erro ao enviar email de rejeiçêo');
       return { success: false, error: error.message };
     }
   }
@@ -185,7 +185,7 @@ export class EmailService {
   ): Promise<void> {
     flowLogger.info(
       { padrinhoId: padrinho.id },
-      'Criando notificação para padrinho'
+      'Criando notificaçêo para padrinho'
     );
 
     try {
@@ -199,14 +199,14 @@ export class EmailService {
         created_at: new Date().toISOString(),
       });
 
-      flowLogger.info('Notificação criada com sucesso');
+      flowLogger.info('Notificaçêo criada com sucesso');
     } catch (error) {
-      flowLogger.error({ error }, 'Erro ao criar notificação para padrinho');
+      flowLogger.error({ error }, 'Erro ao criar notificaçêo para padrinho');
     }
   }
 
   /**
-   * Cria notificação de falha no envio de email
+   * Cria notificaçêo de falha no envio de email
    */
   private static async createFailureNotification(
     afiliado: AfiliadoAprovado,
@@ -215,10 +215,10 @@ export class EmailService {
     try {
       await supabaseAdmin.from('notifications').insert({
         id: crypto.randomUUID(),
-        user_id: null, // Notificação para admin
+        user_id: null, // Notificaçêo para admin
         type: 'EMAIL_FALHOU',
         title: 'Falha no envio de email',
-        message: `Não foi possível enviar email de aprovação para ${afiliado.nome} (${afiliado.codigo})`,
+        message: `Nêo foi possível enviar email de aprovaçêo para ${afiliado.nome} (${afiliado.codigo})`,
         read: false,
         data: {
           afiliadoNome: afiliado.nome,
@@ -228,9 +228,9 @@ export class EmailService {
         created_at: new Date().toISOString(),
       });
 
-      flowLogger.info('Notificação de falha criada');
+      flowLogger.info('Notificaçêo de falha criada');
     } catch (error) {
-      flowLogger.error({ error }, 'Erro ao criar notificação de falha');
+      flowLogger.error({ error }, 'Erro ao criar notificaçêo de falha');
     }
   }
 

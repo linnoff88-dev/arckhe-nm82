@@ -11,8 +11,8 @@ export default function AdminPage() {
 
   const handleAnonymize = async () => {
     const confirmacao = confirm(
-      '⚠️ ATENÇÃO: Esta ação irá substituir TODOS os nomes e emails do sistema por dados fictícios.\n\n' +
-      'Esta operação NÃO pode ser desfeita.\n\n' +
+      '⚠️ ATENÇêO: Esta açêo irá substituir TODOS os nomes e emails do sistema por dados fictícios.\n\n' +
+      'Esta operaçêo NêO pode ser desfeita.\n\n' +
       'Deseja continuar?'
     );
 
@@ -51,7 +51,7 @@ export default function AdminPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-3xl font-bold tracking-tight">Administração</h1>
+        <h1 className="text-3xl font-bold tracking-tight">Administraçêo</h1>
         <p className="text-gray-500">
           Ferramentas administrativas e utilitários do sistema
         </p>
@@ -64,7 +64,7 @@ export default function AdminPage() {
             Anonimizar Dados
           </CardTitle>
           <CardDescription>
-            Substitui todos os nomes e emails por dados fictícios (para não expor informações reais)
+            Substitui todos os nomes e emails por dados fictícios (para nêo expor informações reais)
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
@@ -73,13 +73,13 @@ export default function AdminPage() {
               <AlertCircle className="h-5 w-5 text-yellow-600 mt-0.5" />
               <div className="flex-1">
                 <h4 className="font-medium text-yellow-900 mb-1">
-                  Atenção - Operação Irreversível
+                  Atençêo - Operaçêo Irreversível
                 </h4>
                 <p className="text-sm text-yellow-800">
-                  Esta operação irá substituir TODOS os nomes e emails da tabela <code className="bg-yellow-100 px-1 rounded">pessoas_fisicas</code> por dados fictícios gerados automaticamente.
+                  Esta operaçêo irá substituir TODOS os nomes e emails da tabela <code className="bg-yellow-100 px-1 rounded">pessoas_fisicas</code> por dados fictícios gerados automaticamente.
                 </p>
                 <p className="text-sm text-yellow-800 mt-2">
-                  Esta ação NÃO pode ser desfeita. Certifique-se de ter um backup antes de prosseguir.
+                  Esta açêo NêO pode ser desfeita. Certifique-se de ter um backup antes de prosseguir.
                 </p>
               </div>
             </div>
@@ -88,10 +88,10 @@ export default function AdminPage() {
           <div className="rounded-lg bg-blue-50 p-4 border border-blue-200">
             <h4 className="font-medium text-blue-900 mb-2">O que será feito:</h4>
             <ul className="text-sm text-blue-800 space-y-1 list-disc list-inside">
-              <li>Nomes serão substituídos por combinações de nomes comuns brasileiros</li>
-              <li>Emails serão gerados baseados nos novos nomes (ex: joao.silva@email.com)</li>
-              <li>A consistência será mantida - afiliados e padrinhos verão os novos nomes</li>
-              <li>IDs e relacionamentos permanecerão intactos</li>
+              <li>Nomes serêo substituídos por combinações de nomes comuns brasileiros</li>
+              <li>Emails serêo gerados baseados nos novos nomes (ex: joao.silva@email.com)</li>
+              <li>A consistência será mantida - afiliados e padrinhos verêo os novos nomes</li>
+              <li>IDs e relacionamentos permanecerêo intactos</li>
             </ul>
           </div>
 
@@ -110,7 +110,7 @@ export default function AdminPage() {
             ) : (
               <>
                 <Database className="h-4 w-4 mr-2" />
-                Executar Anonimização
+                Executar Anonimizaçêo
               </>
             )}
           </Button>
@@ -165,7 +165,7 @@ export default function AdminPage() {
               <span className="font-medium">Desenvolvimento</span>
             </div>
             <div className="flex justify-between">
-              <span className="text-gray-600">Autenticação:</span>
+              <span className="text-gray-600">Autenticaçêo:</span>
               <span className="font-medium text-yellow-600">Desabilitada (Dev)</span>
             </div>
           </div>

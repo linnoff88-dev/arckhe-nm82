@@ -45,7 +45,7 @@ export interface AuditLog {
  */
 export class AuditService {
   /**
-   * Registra uma ação de auditoria
+   * Registra uma açêo de auditoria
    *
    * @param log Dados do audit log
    * @param flowLogger Logger do fluxo (opcional)
@@ -90,11 +90,11 @@ export class AuditService {
 
       if (error) {
         logger.error({ error }, 'Erro ao salvar audit log');
-        // Não falhar a operação por erro de audit log
+        // Nêo falhar a operaçêo por erro de audit log
       }
     } catch (error) {
-      logger.error({ error }, 'Exceção ao criar audit log');
-      // Não falhar a operação por erro de audit log
+      logger.error({ error }, 'Exceçêo ao criar audit log');
+      // Nêo falhar a operaçêo por erro de audit log
     }
   }
 
@@ -145,7 +145,7 @@ export class AuditService {
   }
 
   /**
-   * Busca audit logs por ação
+   * Busca audit logs por açêo
    */
   static async getByAction(
     action: AuditAction,
@@ -159,7 +159,7 @@ export class AuditService {
       .limit(limit);
 
     if (error || !data) {
-      logger.error({ error }, 'Erro ao buscar audit logs por ação');
+      logger.error({ error }, 'Erro ao buscar audit logs por açêo');
       return [];
     }
 

@@ -65,14 +65,14 @@ export default function ConfiguracoesEmailPage() {
       });
 
       if (res.ok) {
-        alert("Configuração salva com sucesso!");
+        alert("Configuraçêo salva com sucesso!");
         await buscarConfiguracoes();
       } else {
-        alert("Erro ao salvar configuração");
+        alert("Erro ao salvar configuraçêo");
       }
     } catch (error) {
       console.error("Erro:", error);
-      alert("Erro ao salvar configuração");
+      alert("Erro ao salvar configuraçêo");
     } finally {
       setSalvando(false);
     }
@@ -169,7 +169,7 @@ export default function ConfiguracoesEmailPage() {
             Testar Envio de Email
           </CardTitle>
           <CardDescription>
-            Envie um email de teste para verificar se as configurações SMTP estão corretas
+            Envie um email de teste para verificar se as configurações SMTP estêo corretas
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -263,13 +263,13 @@ export default function ConfiguracoesEmailPage() {
             </p>
             <ol className="list-decimal list-inside space-y-1 ml-4">
               <li>Acesse: <a href="https://myaccount.google.com/security" target="_blank" rel="noopener noreferrer" className="underline">Google Account Security</a></li>
-              <li>Ative "Verificação em duas etapas"</li>
+              <li>Ative "Verificaçêo em duas etapas"</li>
               <li>Vá em "Senhas de app"</li>
               <li>Gere uma senha para "Email"</li>
               <li>Use essa senha (16 caracteres) no campo <code className="bg-yellow-100 px-1 rounded">smtp_password</code></li>
             </ol>
             <p className="mt-2 font-semibold">
-              ⚠️ Não use sua senha normal do Gmail!
+              ⚠️ Nêo use sua senha normal do Gmail!
             </p>
           </CardContent>
         </Card>

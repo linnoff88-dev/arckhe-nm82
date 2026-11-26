@@ -4,7 +4,7 @@ import logger from './logger';
  * Sistema de Monitoramento e Métricas de Performance
  *
  * Features:
- * - Coleta de duração de operações
+ * - Coleta de duraçêo de operações
  * - Cálculo de percentis (P50, P95, P99)
  * - Contadores de eventos
  * - SLA tracking
@@ -23,7 +23,7 @@ export interface MetricData {
   durations: number[]; // Armazena últimas 1000 durações
 }
 
-// In-memory storage (em produção, usar Redis ou similar)
+// In-memory storage (em produçêo, usar Redis ou similar)
 const metrics = new Map<string, MetricData>();
 
 // Contadores de eventos
@@ -34,7 +34,7 @@ const eventCounters = new Map<string, number>();
  */
 export class FlowMetrics {
   /**
-   * Registra a duração de uma operação
+   * Registra a duraçêo de uma operaçêo
    */
   static recordDuration(flowName: string, durationMs: number) {
     let metric = metrics.get(flowName);
@@ -61,7 +61,7 @@ export class FlowMetrics {
     metric.min = Math.min(metric.min, durationMs);
     metric.max = Math.max(metric.max, durationMs);
 
-    // Armazenar duração (manter últimas 1000)
+    // Armazenar duraçêo (manter últimas 1000)
     metric.durations.push(durationMs);
     if (metric.durations.length > 1000) {
       metric.durations.shift();
@@ -108,7 +108,7 @@ export class FlowMetrics {
         duration,
         sla: SLA_P95_MS,
         severity: 'CRITICAL',
-      }, `Operação muito lenta: ${duration}ms > ${CRITICAL_MS}ms`);
+      }, `Operaçêo muito lenta: ${duration}ms > ${CRITICAL_MS}ms`);
     } else if (metric.p95 > SLA_P95_MS) {
       logger.warn({
         flow: flowName,
@@ -217,7 +217,7 @@ export class AlertManager {
   }
 
   /**
-   * Verifica se códigos estão esgotando
+   * Verifica se códigos estêo esgotando
    */
   static async checkCodigosDisponiveis(disponiveis: number) {
     const CRITICAL_THRESHOLD = 10;
@@ -270,7 +270,7 @@ export class AlertManager {
 }
 
 /**
- * Helper para medir tempo de execução de função
+ * Helper para medir tempo de execuçêo de funçêo
  */
 export async function measureExecutionTime<T>(
   flowName: string,
@@ -294,7 +294,7 @@ export async function measureExecutionTime<T>(
 }
 
 /**
- * Decorator para medir tempo de execução de método
+ * Decorator para medir tempo de execuçêo de método
  */
 export function Monitored(flowName: string) {
   return function (

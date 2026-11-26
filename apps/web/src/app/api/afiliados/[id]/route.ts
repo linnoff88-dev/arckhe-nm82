@@ -12,7 +12,7 @@ export async function PUT(
     console.log('📝 PUT /api/afiliados/[id] - ID:', id);
     console.log('📦 Body recebido:', body);
 
-    // Validação básica
+    // Validaçêo básica
     if (!id) {
       return NextResponse.json(
         { error: 'ID do afiliado é obrigatório' },
@@ -20,7 +20,7 @@ export async function PUT(
       );
     }
 
-    // Campos permitidos para atualização
+    // Campos permitidos para atualizaçêo
     const updateData: any = {};
 
     // Informações básicas
@@ -31,7 +31,7 @@ export async function PUT(
     if (body.sexo !== undefined) updateData.sexo = body.sexo || null;
     if (body.telefone !== undefined) updateData.telefone = body.telefone || null;
 
-    // Localização
+    // Localizaçêo
     if (body.cidade !== undefined) updateData.cidade = body.cidade || null;
     if (body.uf !== undefined) updateData.uf = body.uf || null;
 
@@ -87,7 +87,7 @@ export async function GET(
 
     if (!afiliado) {
       return NextResponse.json(
-        { error: 'Afiliado não encontrado' },
+        { error: 'Afiliado nêo encontrado' },
         { status: 404 }
       );
     }

@@ -11,7 +11,7 @@ export async function PUT(
     const session = await getServerSession(authOptions);
 
     if (!session || !session.user.roles?.includes('ADMIN')) {
-      return Response.json({ error: 'Não autorizado' }, { status: 401 });
+      return Response.json({ error: 'Nêo autorizado' }, { status: 401 });
     }
 
     const body = await request.json();
@@ -42,7 +42,7 @@ export async function GET(
     const session = await getServerSession(authOptions);
 
     if (!session || !session.user.roles?.includes('ADMIN')) {
-      return Response.json({ error: 'Não autorizado' }, { status: 401 });
+      return Response.json({ error: 'Nêo autorizado' }, { status: 401 });
     }
 
     const template = await prisma.emailTemplate.findUnique({
@@ -50,7 +50,7 @@ export async function GET(
     });
 
     if (!template) {
-      return Response.json({ error: 'Template não encontrado' }, { status: 404 });
+      return Response.json({ error: 'Template nêo encontrado' }, { status: 404 });
     }
 
     return Response.json({ template });

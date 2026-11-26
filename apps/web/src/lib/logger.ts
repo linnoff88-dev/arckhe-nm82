@@ -31,7 +31,7 @@ export const logger = pino({
     censor: '[REDACTED]',
   },
 
-  // Formatação para desenvolvimento
+  // Formataçêo para desenvolvimento
   transport: isProd
     ? undefined
     : {
@@ -65,7 +65,7 @@ export const logger = pino({
  *
  * @example
  * const flowLogger = createFlowLogger('APROVAR_AFILIADO', 'abc123');
- * flowLogger.info('Iniciando aprovação');
+ * flowLogger.info('Iniciando aprovaçêo');
  * flowLogger.info({ codigoId: 'xyz' }, 'Código atribuído');
  */
 export function createFlowLogger(flow: string, flowId: string) {
@@ -104,7 +104,7 @@ export function logFlowStart(flow: FlowType, data?: any) {
 }
 
 /**
- * Helper para logar fim de fluxo com duração
+ * Helper para logar fim de fluxo com duraçêo
  */
 export function logFlowEnd(
   flowLogger: pino.Logger,

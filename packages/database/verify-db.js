@@ -1,4 +1,4 @@
-// Script de verificação do banco de dados
+// Script de verificaçêo do banco de dados
 const { PrismaClient } = require('@prisma/client');
 
 const prisma = new PrismaClient();
@@ -7,10 +7,10 @@ async function verifyDatabase() {
   console.log('🔍 Verificando banco de dados...\n');
 
   try {
-    // 1. Verificar conexão
-    console.log('1️⃣ Testando conexão...');
+    // 1. Verificar conexêo
+    console.log('1️⃣ Testando conexêo...');
     await prisma.$connect();
-    console.log('   ✅ Conexão OK\n');
+    console.log('   ✅ Conexêo OK\n');
 
     // 2. Verificar tabelas principais
     console.log('2️⃣ Verificando tabelas:');
@@ -70,26 +70,26 @@ async function verifyDatabase() {
       console.log(`   ❌ Erro ao verificar códigos: ${error.message}`);
     }
 
-    console.log('\n✅ VERIFICAÇÃO COMPLETA!\n');
+    console.log('\n✅ VERIFICAÇêO COMPLETA!\n');
     console.log('📊 Resumo:');
     console.log('   - Banco de dados: OK');
     console.log('   - Tabelas criadas: OK');
     console.log('   - Próximo passo: Testar login em http://localhost:3000/auth/login\n');
 
   } catch (error) {
-    console.error('\n❌ ERRO NA VERIFICAÇÃO:');
+    console.error('\n❌ ERRO NA VERIFICAÇêO:');
     console.error(`   ${error.message}\n`);
 
     if (error.message.includes('does not exist') || error.message.includes('relation')) {
       console.log('💡 DIAGNÓSTICO:');
-      console.log('   As tabelas ainda não existem no banco de dados.');
+      console.log('   As tabelas ainda nêo existem no banco de dados.');
       console.log('   Você precisa executar os scripts SQL no Supabase Dashboard.\n');
-      console.log('👉 AÇÃO NECESSÁRIA:');
+      console.log('👉 AÇêO NECESSÁRIA:');
       console.log('   Siga o arquivo: packages/database/prisma/DATABASE-SETUP.md');
       console.log('   Execute os passos 1, 2 e 3 (scripts SQL no Supabase)\n');
     } else if (error.message.includes('connect') || error.message.includes('reach')) {
       console.log('💡 DIAGNÓSTICO:');
-      console.log('   Não foi possível conectar ao banco de dados.');
+      console.log('   Nêo foi possível conectar ao banco de dados.');
       console.log('   Verifique se a URL do banco está correta no .env\n');
     }
   } finally {

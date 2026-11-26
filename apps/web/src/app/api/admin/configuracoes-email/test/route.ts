@@ -9,14 +9,14 @@ export async function POST(request: NextRequest) {
     const session = await getServerSession(authOptions);
 
     if (!session || !session.user.roles?.includes('ADMIN')) {
-      return Response.json({ error: 'Não autorizado' }, { status: 401 });
+      return Response.json({ error: 'Nêo autorizado' }, { status: 401 });
     }
 
     const body = await request.json();
     const { email } = body;
 
     if (!email) {
-      return Response.json({ error: 'Email não fornecido' }, { status: 400 });
+      return Response.json({ error: 'Email nêo fornecido' }, { status: 400 });
     }
 
     // Verificar se tem template de teste ou criar email manual
@@ -65,21 +65,21 @@ export async function POST(request: NextRequest) {
       await transporter.sendMail({
         from: `"${configMap.remetente_nome || 'INEMA.VIP'}" <${configMap.remetente_email || configMap.smtp_user}>`,
         to: email,
-        subject: '✅ Teste de Configuração SMTP - INEMA.VIP',
-        text: `Olá!\n\nEste é um email de teste para verificar se as configurações SMTP estão funcionando corretamente.\n\nSe você recebeu este email, significa que:\n✅ Servidor SMTP está configurado corretamente\n✅ Credenciais de autenticação estão válidas\n✅ O sistema pode enviar emails\n\nData/Hora: ${new Date().toLocaleString('pt-BR')}\n\nINEMA.VIP - Sistema de Gestão`,
+        subject: '✅ Teste de Configuraçêo SMTP - INEMA.VIP',
+        text: `Olá!\n\nEste é um email de teste para verificar se as configurações SMTP estêo funcionando corretamente.\n\nSe você recebeu este email, significa que:\n✅ Servidor SMTP está configurado corretamente\n✅ Credenciais de autenticaçêo estêo válidas\n✅ O sistema pode enviar emails\n\nData/Hora: ${new Date().toLocaleString('pt-BR')}\n\nINEMA.VIP - Sistema de Gestêo`,
         html: `
-          <h2>✅ Teste de Configuração SMTP</h2>
+          <h2>✅ Teste de Configuraçêo SMTP</h2>
           <p>Olá!</p>
-          <p>Este é um email de teste para verificar se as configurações SMTP estão funcionando corretamente.</p>
+          <p>Este é um email de teste para verificar se as configurações SMTP estêo funcionando corretamente.</p>
           <p>Se você recebeu este email, significa que:</p>
           <ul>
             <li>✅ Servidor SMTP está configurado corretamente</li>
-            <li>✅ Credenciais de autenticação estão válidas</li>
+            <li>✅ Credenciais de autenticaçêo estêo válidas</li>
             <li>✅ O sistema pode enviar emails</li>
           </ul>
           <p><small>Data/Hora: ${new Date().toLocaleString('pt-BR')}</small></p>
           <hr>
-          <p><strong>INEMA.VIP</strong> - Sistema de Gestão</p>
+          <p><strong>INEMA.VIP</strong> - Sistema de Gestêo</p>
         `,
       });
     }

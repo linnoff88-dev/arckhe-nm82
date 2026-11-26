@@ -17,7 +17,7 @@ export function Header() {
         <div className="flex-1">
           <Link href="/dashboard" className="flex items-center space-x-2">
             <span className="font-bold text-xl text-gray-900">INEMA.VIP</span>
-            <span className="text-sm text-gray-500">Gestão de Convites</span>
+            <span className="text-sm text-gray-500">Gestêo de Convites</span>
           </Link>
         </div>
 

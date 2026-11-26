@@ -13,7 +13,7 @@ const statusMapping: Record<string, string> = {
 
 export async function POST(request: Request) {
   try {
-    console.log('🔄 Iniciando correção de status dos afiliados...');
+    console.log('🔄 Iniciando correçêo de status dos afiliados...');
 
     // Read CSV file (go up 2 levels from apps/web to project root)
     const csvPath = path.join(process.cwd(), '..', '..', 'reais', 'afiliados_rows.csv');
@@ -25,7 +25,7 @@ export async function POST(request: Request) {
     const statusIndex = headers.indexOf('status');
 
     if (idIndex === -1 || statusIndex === -1) {
-      throw new Error('Colunas id ou status não encontradas no CSV');
+      throw new Error('Colunas id ou status nêo encontradas no CSV');
     }
 
     let updated = 0;
@@ -76,7 +76,7 @@ export async function POST(request: Request) {
       updated,
       errors,
       statusCounts,
-      message: `Correção concluída! ${updated} afiliados atualizados, ${errors} erros.`,
+      message: `Correçêo concluída! ${updated} afiliados atualizados, ${errors} erros.`,
     });
   } catch (error: any) {
     console.error('Error fixing status:', error);

@@ -121,7 +121,7 @@ async function incrementarConvitesUsados(padrinhoId: string) {
 }
 
 /**
- * CENÁRIO A: Padrinho não existe
+ * CENÁRIO A: Padrinho nêo existe
  */
 async function processarPadrinhoInexistente(afiliado: any): Promise<ResultadoProcessamento> {
   console.log(`⚠️ Padrinho inexistente para afiliado: ${afiliado.afiliado.email}`);
@@ -151,7 +151,7 @@ async function processarPadrinhoInexistente(afiliado: any): Promise<ResultadoPro
   return {
     afiliadoId: afiliado.id,
     status: 'SEM_PADRINHO',
-    mensagem: 'Padrinho não encontrado',
+    mensagem: 'Padrinho nêo encontrado',
     emailsEnviados: 1,
   };
 }
@@ -291,7 +291,7 @@ async function processarJaMembro(afiliado: any): Promise<ResultadoProcessamento>
 }
 
 /**
- * CENÁRIO D: APROVAÇÃO AUTOMÁTICA
+ * CENÁRIO D: APROVAÇêO AUTOMÁTICA
  */
 async function processarAprovacao(afiliado: any): Promise<ResultadoProcessamento> {
   console.log(`✅ Aprovando afiliado: ${afiliado.afiliado.email}`);
@@ -367,7 +367,7 @@ async function processarAprovacao(afiliado: any): Promise<ResultadoProcessamento
 }
 
 /**
- * FUNÇÃO PRINCIPAL: Processar um afiliado pendente
+ * FUNÇêO PRINCIPAL: Processar um afiliado pendente
  */
 export async function processarAfiliadoPendente(): Promise<ResultadoProcessamento | null> {
   console.log('🤖 Iniciando processamento de afiliado pendente...');
@@ -425,7 +425,7 @@ export async function iniciarWorker() {
 
   console.log(`⏰ Intervalo configurado: ${intervaloMin} minutos`);
 
-  // Função de processamento
+  // Funçêo de processamento
   const processar = async () => {
     try {
       const resultado = await processarAfiliadoPendente();

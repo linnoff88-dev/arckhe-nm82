@@ -10,7 +10,7 @@ export async function GET(request: Request) {
     const status = searchParams.get('status');
     const limit = searchParams.get('limit') || '100';
 
-    // Build query - dados do afiliado estão denormalizados na tabela afiliados
+    // Build query - dados do afiliado estêo denormalizados na tabela afiliados
     let query = supabaseAdmin
       .from('afiliados')
       .select(`

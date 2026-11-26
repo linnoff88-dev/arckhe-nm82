@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: 'nm82 - INEMA.VIP Community Management',
-  description: 'Sistema Integrado de Gestão de Comunidade e Marketing de Afiliados',
+  description: 'Sistema Integrado de Gestêo de Comunidade e Marketing de Afiliados',
 };
 
 export default function RootLayout({

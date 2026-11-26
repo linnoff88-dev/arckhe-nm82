@@ -502,7 +502,7 @@ export default function AfiliadosPage() {
               <div className="rounded-md bg-blue-50 p-4 mt-4">
                 <p className="text-sm text-blue-900">
                   ℹ️ O status deste afiliado é gerenciado automaticamente pelo workflow n8n.
-                  Para modificar o status, utilize o sistema de automação.
+                  Para modificar o status, utilize o sistema de automaçêo.
                 </p>
               </div>
             </div>
@@ -603,9 +603,9 @@ export default function AfiliadosPage() {
               </div>
             </div>
 
-            {/* Localização */}
+            {/* Localizaçêo */}
             <div className="space-y-4">
-              <h3 className="text-sm font-semibold text-gray-900">Localização</h3>
+              <h3 className="text-sm font-semibold text-gray-900">Localizaçêo</h3>
 
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
@@ -635,7 +635,7 @@ export default function AfiliadosPage() {
               <h3 className="text-sm font-semibold text-gray-900">Informações Adicionais</h3>
 
               <div className="space-y-2">
-                <Label htmlFor="nichoAtuacao">Nicho de Atuação</Label>
+                <Label htmlFor="nichoAtuacao">Nicho de Atuaçêo</Label>
                 <Input
                   id="nichoAtuacao"
                   value={formData.nichoAtuacao}

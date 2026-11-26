@@ -111,7 +111,7 @@ export default function PadrinhosPage() {
   const [limit, setLimit] = useState(100);
   const [isSaving, setIsSaving] = useState(false);
 
-  // Form state para edição
+  // Form state para ediçêo
   const [formData, setFormData] = useState({
     convitesEnviados: 0,
     convitesUsados: 0,
@@ -188,9 +188,9 @@ export default function PadrinhosPage() {
   const handleSalvar = async () => {
     if (!selectedPadrinho) return;
 
-    // Validação
+    // Validaçêo
     if (formData.convitesUsados > formData.convitesEnviados) {
-      alert('Convites usados não pode ser maior que enviados');
+      alert('Convites usados nêo pode ser maior que enviados');
       return;
     }
 
@@ -320,7 +320,7 @@ export default function PadrinhosPage() {
             <TableRow>
               <TableHead>Nome</TableHead>
               <TableHead>Email</TableHead>
-              <TableHead>Localização</TableHead>
+              <TableHead>Localizaçêo</TableHead>
               <TableHead className="text-center">Enviados</TableHead>
               <TableHead className="text-center">Usados</TableHead>
               <TableHead className="text-center">Disponíveis</TableHead>
@@ -454,11 +454,11 @@ export default function PadrinhosPage() {
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <div className="text-sm font-medium text-gray-500">Localização</div>
+                  <div className="text-sm font-medium text-gray-500">Localizaçêo</div>
                   <div className="text-base">
                     {selectedPadrinho.cidade && selectedPadrinho.uf
                       ? `${selectedPadrinho.cidade}, ${selectedPadrinho.uf}`
-                      : selectedPadrinho.cidade || 'Não informado'}
+                      : selectedPadrinho.cidade || 'Nêo informado'}
                   </div>
                 </div>
                 <div>
@@ -627,21 +627,21 @@ export default function PadrinhosPage() {
                   <div>
                     <span className="text-gray-500">CPF:</span>
                     <p className="font-medium text-gray-900">
-                      {selectedPadrinho.cpf || 'Não informado'}
+                      {selectedPadrinho.cpf || 'Nêo informado'}
                     </p>
                   </div>
                   <div>
-                    <span className="text-gray-500">Nicho de Atuação:</span>
+                    <span className="text-gray-500">Nicho de Atuaçêo:</span>
                     <p className="font-medium text-gray-900">
-                      {selectedPadrinho.nicho_atuacao || 'Não informado'}
+                      {selectedPadrinho.nicho_atuacao || 'Nêo informado'}
                     </p>
                   </div>
                   <div>
-                    <span className="text-gray-500">Localização:</span>
+                    <span className="text-gray-500">Localizaçêo:</span>
                     <p className="font-medium text-gray-900">
                       {selectedPadrinho.cidade && selectedPadrinho.uf
                         ? `${selectedPadrinho.cidade}, ${selectedPadrinho.uf}`
-                        : selectedPadrinho.cidade || 'Não informado'}
+                        : selectedPadrinho.cidade || 'Nêo informado'}
                     </p>
                   </div>
                   <div>
@@ -673,7 +673,7 @@ export default function PadrinhosPage() {
               </div>
             )}
 
-            {/* Campos de Edição */}
+            {/* Campos de Ediçêo */}
             <div className="border-t pt-4">
               <h4 className="font-medium text-gray-900 mb-3">Editar Convites</h4>
 
@@ -786,7 +786,7 @@ export default function PadrinhosPage() {
                 </div>
 
                 <div className="space-y-2">
-                  <Label htmlFor="cartao">Possui Cartão</Label>
+                  <Label htmlFor="cartao">Possui Cartêo</Label>
                   <Select
                     value={formData.cartao.toString()}
                     onValueChange={(v) => updateFormData('cartao', v === 'true')}
@@ -796,7 +796,7 @@ export default function PadrinhosPage() {
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="true">Sim</SelectItem>
-                      <SelectItem value="false">Não</SelectItem>
+                      <SelectItem value="false">Nêo</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -847,7 +847,7 @@ export default function PadrinhosPage() {
                     <SelectItem value="Fundamental">Ensino Fundamental</SelectItem>
                     <SelectItem value="Médio">Ensino Médio</SelectItem>
                     <SelectItem value="Superior">Ensino Superior</SelectItem>
-                    <SelectItem value="Pós-graduação">Pós-graduação</SelectItem>
+                    <SelectItem value="Pós-graduaçêo">Pós-graduaçêo</SelectItem>
                     <SelectItem value="Mestrado">Mestrado</SelectItem>
                     <SelectItem value="Doutorado">Doutorado</SelectItem>
                   </SelectContent>
@@ -857,7 +857,7 @@ export default function PadrinhosPage() {
 
             {formData.convitesUsados > formData.convitesEnviados && (
               <div className="rounded-md bg-red-50 p-3 text-sm text-red-800">
-                ⚠️ Convites usados não pode ser maior que enviados
+                ⚠️ Convites usados nêo pode ser maior que enviados
               </div>
             )}
           </div>

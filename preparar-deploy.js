@@ -30,14 +30,14 @@ essentialFiles.forEach(file => {
 });
 
 if (!allFilesExist) {
-  console.log('\n❌ Alguns arquivos essenciais estão faltando!\n');
+  console.log('\n❌ Alguns arquivos essenciais estêo faltando!\n');
   process.exit(1);
 }
 
 console.log('\n✅ Todos os arquivos essenciais encontrados!\n');
 
 // 3. Testar build local
-console.log('🔨 Testando build de produção...');
+console.log('🔨 Testando build de produçêo...');
 console.log('   (Isso pode levar alguns minutos)\n');
 
 try {
@@ -69,7 +69,7 @@ console.log('\n✅ PROJETO PRONTO PARA DEPLOY!\n');
 console.log('📋 PRÓXIMOS PASSOS:\n');
 console.log('1. Commitar o código:');
 console.log('   git add .');
-console.log('   git commit -m "feat: Preparar para deploy em produção"');
+console.log('   git commit -m "feat: Preparar para deploy em produçêo"');
 console.log('   git push\n');
 console.log('2. Acessar https://vercel.com');
 console.log('3. Importar repositório do GitHub');
@@ -92,4 +92,4 @@ NEXTAUTH_URL=https://SEU-PROJETO.vercel.app
 `;
 
 fs.writeFileSync('.env.production', envContent);
-console.log('💾 Variáveis salvas em .env.production (não será commitado)\n');
+console.log('💾 Variáveis salvas em .env.production (nêo será commitado)\n');

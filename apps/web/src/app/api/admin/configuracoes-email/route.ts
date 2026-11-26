@@ -8,7 +8,7 @@ export async function GET() {
     const session = await getServerSession(authOptions);
 
     if (!session || !session.user.roles?.includes('ADMIN')) {
-      return Response.json({ error: 'Não autorizado' }, { status: 401 });
+      return Response.json({ error: 'Nêo autorizado' }, { status: 401 });
     }
 
     const { data: configuracoes, error } = await supabaseAdmin
@@ -36,7 +36,7 @@ export async function PUT(request: NextRequest) {
     const session = await getServerSession(authOptions);
 
     if (!session || !session.user.roles?.includes('ADMIN')) {
-      return Response.json({ error: 'Não autorizado' }, { status: 401 });
+      return Response.json({ error: 'Nêo autorizado' }, { status: 401 });
     }
 
     const body = await request.json();
@@ -55,9 +55,9 @@ export async function PUT(request: NextRequest) {
 
     return Response.json({ configuracao });
   } catch (error: any) {
-    console.error('Erro ao atualizar configuração:', error);
+    console.error('Erro ao atualizar configuraçêo:', error);
     return Response.json({
-      error: 'Erro ao atualizar configuração',
+      error: 'Erro ao atualizar configuraçêo',
       details: error.message
     }, { status: 500 });
   }

@@ -15,7 +15,7 @@ export async function POST(
 
     if (!motivo) {
       return NextResponse.json(
-        { error: 'Motivo da rejeição é obrigatório' },
+        { error: 'Motivo da rejeiçêo é obrigatório' },
         { status: 400 }
       );
     }

@@ -191,7 +191,7 @@ export default function UsuariosPage() {
   const handleCreateUser = () => {
     setError('');
     if (!formData.email || !formData.password || formData.roles.length === 0) {
-      setError('Email, senha e pelo menos uma role são obrigatórios');
+      setError('Email, senha e pelo menos uma role sêo obrigatórios');
       return;
     }
     createUserMutation.mutate(formData);
@@ -243,7 +243,7 @@ export default function UsuariosPage() {
     }
 
     if (passwordData.newPassword !== passwordData.confirmPassword) {
-      setError('As senhas não coincidem');
+      setError('As senhas nêo coincidem');
       return;
     }
 

@@ -84,7 +84,7 @@ export async function GET() {
         .not('email', 'is', null),
     ]);
 
-    // Buscar distribuição por UF
+    // Buscar distribuiçêo por UF
     const { data: pessoasComUF } = await supabaseAdmin
       .from('pessoas_fisicas')
       .select('uf')

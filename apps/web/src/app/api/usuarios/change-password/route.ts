@@ -6,11 +6,11 @@ import { supabaseAdmin } from '@/lib/supabase';
 // POST /api/usuarios/change-password - Trocar senha
 export async function POST(request: Request) {
   try {
-    // Obter sessão do usuário logado
+    // Obter sessêo do usuário logado
     const session = await getServerSession(authOptions);
 
     // TEMPORARY: Durante desenvolvimento, permitir sem auth se fornecer userId
-    // TODO: Remover após ativar autenticação
+    // TODO: Remover após ativar autenticaçêo
     let userId: string;
     const body = await request.json();
 
@@ -87,7 +87,7 @@ export async function POST(request: Request) {
 
     if (userError || !userData.user) {
       return NextResponse.json(
-        { error: 'Usuário não encontrado' },
+        { error: 'Usuário nêo encontrado' },
         { status: 404 }
       );
     }

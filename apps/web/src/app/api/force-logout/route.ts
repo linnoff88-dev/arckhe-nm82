@@ -3,7 +3,7 @@ import { cookies } from 'next/headers';
 
 /**
  * API de logout forçado
- * Limpa todos os cookies de sessão
+ * Limpa todos os cookies de sessêo
  *
  * Acesse: http://localhost:3000/api/force-logout
  */
@@ -21,7 +21,7 @@ export async function GET() {
       '__Secure-next-auth.callback-url',
     ];
 
-    // Deletar todos os cookies de autenticação
+    // Deletar todos os cookies de autenticaçêo
     authCookies.forEach(cookieName => {
       cookieStore.delete(cookieName);
     });
@@ -74,7 +74,7 @@ export async function GET() {
     <div class="spinner"></div>
     <p>Redirecionando para login...</p>
     <p style="margin-top: 1rem; font-size: 0.875rem;">
-      Se não redirecionar automaticamente,
+      Se nêo redirecionar automaticamente,
       <a href="/auth/login" style="color: #059669;">clique aqui</a>
     </p>
   </div>

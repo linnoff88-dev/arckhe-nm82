@@ -9,7 +9,7 @@ export async function PUT(
     const { id } = params;
     const body = await request.json();
 
-    // Validação básica
+    // Validaçêo básica
     if (!id) {
       return NextResponse.json(
         { error: 'ID do padrinho é obrigatório' },
@@ -17,7 +17,7 @@ export async function PUT(
       );
     }
 
-    // Campos permitidos para atualização
+    // Campos permitidos para atualizaçêo
     const updateData: any = {};
 
     // Convites

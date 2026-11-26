@@ -10,7 +10,7 @@ import logger from '@/lib/logger';
  * - Transaction ACID (atribuir código, atualizar status, incrementar convites)
  * - Audit log
  * - Envio de email com retry automático
- * - Notificação para padrinho
+ * - Notificaçêo para padrinho
  *
  * Features:
  * - Logging estruturado com Pino
@@ -45,7 +45,7 @@ export async function POST(
         afiliadoId,
         ip: ipAddress,
       },
-      'Requisição de aprovação de afiliado recebida'
+      'Requisiçêo de aprovaçêo de afiliado recebida'
     );
 
     // Execute approval flow
@@ -106,15 +106,15 @@ export async function POST(
     const errorMap: Record<string, { status: number; message: string }> = {
       AFILIADO_NAO_ENCONTRADO: {
         status: 404,
-        message: 'Afiliado não encontrado',
+        message: 'Afiliado nêo encontrado',
       },
       STATUS_INVALIDO: {
         status: 400,
-        message: 'Afiliado já foi processado (não está pendente)',
+        message: 'Afiliado já foi processado (nêo está pendente)',
       },
       PADRINHO_NAO_ENCONTRADO: {
         status: 404,
-        message: 'Padrinho não encontrado',
+        message: 'Padrinho nêo encontrado',
       },
       PADRINHO_INATIVO: {
         status: 400,
@@ -126,11 +126,11 @@ export async function POST(
       },
       CODIGOS_ESGOTADOS: {
         status: 409,
-        message: 'Não há códigos de convite disponíveis no sistema',
+        message: 'Nêo há códigos de convite disponíveis no sistema',
       },
       CODIGO_NAO_ENCONTRADO: {
         status: 409,
-        message: 'Não foi possível encontrar código disponível',
+        message: 'Nêo foi possível encontrar código disponível',
       },
       CODIGO_JA_ATRIBUIDO: {
         status: 409,

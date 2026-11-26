@@ -10,10 +10,10 @@ export default function AuthErrorPage() {
   const error = searchParams.get('error')
 
   const errorMessages: Record<string, string> = {
-    Configuration: 'Erro de configuração do servidor.',
+    Configuration: 'Erro de configuraçêo do servidor.',
     AccessDenied: 'Acesso negado.',
     Verification: 'Token expirado ou já foi usado.',
-    Default: 'Ocorreu um erro durante a autenticação.',
+    Default: 'Ocorreu um erro durante a autenticaçêo.',
   }
 
   const message = error && error in errorMessages
@@ -39,7 +39,7 @@ export default function AuthErrorPage() {
               />
             </svg>
           </div>
-          <h1 className="text-2xl font-bold text-gray-900">Erro de Autenticação</h1>
+          <h1 className="text-2xl font-bold text-gray-900">Erro de Autenticaçêo</h1>
           <p className="mt-2 text-sm text-gray-600">{message}</p>
         </div>
 

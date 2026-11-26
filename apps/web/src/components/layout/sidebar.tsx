@@ -33,14 +33,14 @@ const navItems: NavItem[] = [
   { title: 'Afiliados', href: '/afiliados', icon: UserCheck },
   { title: 'Códigos', href: '/codigos', icon: Ticket },
   {
-    title: 'Configuração',
+    title: 'Configuraçêo',
     href: '/admin',
     icon: Settings,
     children: [
       { title: 'Usuários', href: '/admin/usuarios', icon: UserCog },
       { title: 'Templates de Email', href: '/admin/templates-email', icon: Mail },
       { title: 'Configurações Email', href: '/admin/configuracoes-email', icon: Settings },
-      { title: 'Anonimização', href: '/admin', icon: Settings },
+      { title: 'Anonimizaçêo', href: '/admin', icon: Settings },
       { title: 'Página de Convite', href: '/convite', icon: Mail },
       { title: 'Logout', href: '/api/force-logout', icon: LogOut },
     ],
@@ -49,7 +49,7 @@ const navItems: NavItem[] = [
 
 export function Sidebar() {
   const pathname = usePathname();
-  const [expandedItems, setExpandedItems] = useState<string[]>(['Configuração']);
+  const [expandedItems, setExpandedItems] = useState<string[]>(['Configuraçêo']);
 
   const toggleExpand = (title: string) => {
     setExpandedItems((prev) =>

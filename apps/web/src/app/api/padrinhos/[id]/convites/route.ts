@@ -12,24 +12,24 @@ export async function PUT(
     const body = await request.json();
     const { convitesEnviados, convitesUsados } = body;
 
-    // Validação
+    // Validaçêo
     if (convitesEnviados === undefined || convitesUsados === undefined) {
       return NextResponse.json(
-        { error: 'Campos convitesEnviados e convitesUsados são obrigatórios' },
+        { error: 'Campos convitesEnviados e convitesUsados sêo obrigatórios' },
         { status: 400 }
       );
     }
 
     if (convitesEnviados < 0 || convitesUsados < 0) {
       return NextResponse.json(
-        { error: 'Valores não podem ser negativos' },
+        { error: 'Valores nêo podem ser negativos' },
         { status: 400 }
       );
     }
 
     if (convitesUsados > convitesEnviados) {
       return NextResponse.json(
-        { error: 'Convites usados não pode ser maior que enviados' },
+        { error: 'Convites usados nêo pode ser maior que enviados' },
         { status: 400 }
       );
     }

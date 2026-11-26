@@ -39,7 +39,7 @@ export default function ConvitePage() {
 
     try {
       if (!padrinhoId) {
-        throw new Error("Padrinho não identificado na URL.");
+        throw new Error("Padrinho nêo identificado na URL.");
       }
 
       const afiliado = {
@@ -64,7 +64,7 @@ export default function ConvitePage() {
       }
 
       setMessage({
-        text: "🎉 Afiliado cadastrado com sucesso! Aguarde a aprovação.",
+        text: "🎉 Afiliado cadastrado com sucesso! Aguarde a aprovaçêo.",
         type: "success",
       });
 
@@ -105,14 +105,14 @@ export default function ConvitePage() {
           Somos uma grande comunidade de autoaprendizado e você recebeu um{" "}
           <span className="text-yellow-400 font-semibold">CONVITE ESPECIAL</span>{" "}
           de um PADRINHO para conhecer a nossa comunidade — e também para viver
-          sua própria transformação.
+          sua própria transformaçêo.
           <br />
           <br />
           Estamos em uma nova era, onde a Inteligência Artificial e os
-          Humanoides estão moldando o futuro da humanidade.
+          Humanoides estêo moldando o futuro da humanidade.
           <br />
           <br />
-          Faça seu cadastro e aguarde a aprovação de acesso para iniciar essa
+          Faça seu cadastro e aguarde a aprovaçêo de acesso para iniciar essa
           jornada conosco. Receberá email para o acesso.
         </p>
 
@@ -184,7 +184,7 @@ export default function ConvitePage() {
           <input
             type="text"
             name="nicho_atuacao"
-            placeholder="Nicho de atuação"
+            placeholder="Nicho de atuaçêo"
             className="w-full px-4 py-2.5 bg-gray-900/80 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent"
           />
 

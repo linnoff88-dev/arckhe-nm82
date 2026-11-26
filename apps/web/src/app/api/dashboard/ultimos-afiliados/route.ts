@@ -40,7 +40,7 @@ export async function GET() {
           .eq('id', afiliado.padrinho_id)
           .single();
 
-        // Formatar localização do afiliado (dados denormalizados)
+        // Formatar localizaçêo do afiliado (dados denormalizados)
         let localizacao = '-';
         if (afiliado.cidade && afiliado.uf) {
           localizacao = `${afiliado.cidade}, ${afiliado.uf}`;
@@ -50,7 +50,7 @@ export async function GET() {
           localizacao = afiliado.cidade;
         }
 
-        // Formatar localização do padrinho
+        // Formatar localizaçêo do padrinho
         let padrinhoLocalizacao = '';
         if (padrinho?.cidade && padrinho?.uf) {
           padrinhoLocalizacao = `${padrinho.cidade}, ${padrinho.uf}`;

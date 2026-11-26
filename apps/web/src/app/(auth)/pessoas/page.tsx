@@ -140,7 +140,7 @@ export default function PessoasPage() {
 
   const handleEditar = (pessoa: PessoaFisica) => {
     try {
-      console.log('📝 Abrindo edição para pessoa:', pessoa.id, pessoa.nome);
+      console.log('📝 Abrindo ediçêo para pessoa:', pessoa.id, pessoa.nome);
       setSelectedPessoa(pessoa);
       setFormData({
         nome: pessoa.nome || '',
@@ -165,7 +165,7 @@ export default function PessoasPage() {
       });
       setShowEditDialog(true);
     } catch (error) {
-      console.error('❌ Erro ao abrir edição:', error);
+      console.error('❌ Erro ao abrir ediçêo:', error);
       alert(`Erro ao abrir formulário: ${error instanceof Error ? error.message : 'Erro desconhecido'}`);
     }
   };
@@ -178,21 +178,21 @@ export default function PessoasPage() {
 
     console.log('💾 Iniciando salvamento:', { id: selectedPessoa.id, formData });
 
-    // Validação
+    // Validaçêo
     if (!formData.nome || !formData.email) {
-      alert('Nome e email são obrigatórios');
+      alert('Nome e email sêo obrigatórios');
       return;
     }
 
     if (formData.convites_usados > formData.convites_enviados) {
-      alert('Convites usados não pode ser maior que enviados');
+      alert('Convites usados nêo pode ser maior que enviados');
       return;
     }
 
     setIsSaving(true);
 
     try {
-      console.log('📡 Enviando requisição PUT para:', `/api/pessoas-fisicas/${selectedPessoa.id}`);
+      console.log('📡 Enviando requisiçêo PUT para:', `/api/pessoas-fisicas/${selectedPessoa.id}`);
 
       const res = await fetch(`/api/pessoas-fisicas/${selectedPessoa.id}`, {
         method: 'PUT',
@@ -439,7 +439,7 @@ export default function PessoasPage() {
                     onValueChange={(v) => updateFormData('sexo', v)}
                   >
                     <SelectTrigger>
-                      <SelectValue placeholder="Não informado" />
+                      <SelectValue placeholder="Nêo informado" />
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="M">Masculino</SelectItem>
@@ -451,10 +451,10 @@ export default function PessoasPage() {
               </div>
             </div>
 
-            {/* Localização */}
+            {/* Localizaçêo */}
             <div className="space-y-4">
               <h3 className="font-semibold text-gray-900 border-b pb-2">
-                Localização
+                Localizaçêo
               </h3>
 
               <div className="grid grid-cols-3 gap-4">
@@ -488,7 +488,7 @@ export default function PessoasPage() {
               </h3>
 
               <div>
-                <Label htmlFor="nicho_atuacao">Nicho de Atuação</Label>
+                <Label htmlFor="nicho_atuacao">Nicho de Atuaçêo</Label>
                 <Input
                   id="nicho_atuacao"
                   value={formData.nicho_atuacao}
@@ -550,7 +550,7 @@ export default function PessoasPage() {
 
               {formData.convites_usados > formData.convites_enviados && (
                 <div className="rounded-md bg-red-50 p-3 text-sm text-red-800">
-                  ⚠️ Convites usados não pode ser maior que enviados
+                  ⚠️ Convites usados nêo pode ser maior que enviados
                 </div>
               )}
             </div>
@@ -637,7 +637,7 @@ export default function PessoasPage() {
                 </div>
 
                 <div className="space-y-2">
-                  <Label htmlFor="cartao">Possui Cartão</Label>
+                  <Label htmlFor="cartao">Possui Cartêo</Label>
                   <Select
                     value={formData.cartao.toString()}
                     onValueChange={(v) => updateFormData('cartao', v === 'true')}
@@ -647,7 +647,7 @@ export default function PessoasPage() {
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="true">Sim</SelectItem>
-                      <SelectItem value="false">Não</SelectItem>
+                      <SelectItem value="false">Nêo</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -702,7 +702,7 @@ export default function PessoasPage() {
                     <SelectItem value="Fundamental">Ensino Fundamental</SelectItem>
                     <SelectItem value="Médio">Ensino Médio</SelectItem>
                     <SelectItem value="Superior">Ensino Superior</SelectItem>
-                    <SelectItem value="Pós-graduação">Pós-graduação</SelectItem>
+                    <SelectItem value="Pós-graduaçêo">Pós-graduaçêo</SelectItem>
                     <SelectItem value="Mestrado">Mestrado</SelectItem>
                     <SelectItem value="Doutorado">Doutorado</SelectItem>
                   </SelectContent>

@@ -1,23 +1,23 @@
-# 📚 Documentação do Projeto - Sistema de Convites NM82
+# 📚 Documentaçêo do Projeto - Sistema de Convites NM82
 
-**Última Atualização:** 02/11/2025
+**Última Atualizaçêo:** 02/11/2025
 
 ---
 
 ## 📋 Índice Rápido
 
 ### 🎯 Planejamento
-- [PRD - Visão Geral](prd.md)
+- [PRD - Visêo Geral](prd.md)
 - [Requisitos Funcionais](prd/requisitos-funcionais.md)
 - [Integrações](prd/integracoes.md)
 
 ### 🏗️ Arquitetura
-- [**RF-003 e RF-004: Fluxo de Aprovação**](arquitetura/fluxo-aprovacao-rf-003-004.md) ⭐ NOVO
+- [**RF-003 e RF-004: Fluxo de Aprovaçêo**](arquitetura/fluxo-aprovacao-rf-003-004.md) ⭐ NOVO
 - [**Resumo Executivo**](arquitetura/RESUMO-EXECUTIVO.md) ⭐ NOVO
 
 ### 🔧 Guias de Desenvolvimento
 - [Retomar Rápido](../.ai/RETOMAR-RAPIDO.md) - Como iniciar após pausa
-- [Sessão 02/11/2025](../.ai/SESSAO-02-11-2025.md) - Documentação da sessão atual
+- [Sessêo 02/11/2025](../.ai/SESSAO-02-11-2025.md) - Documentaçêo da sessêo atual
 
 ---
 
@@ -25,13 +25,13 @@
 
 ### ✅ Fase 1 (Completa)
 - [x] Dashboard Administrativo
-- [x] Autenticação e Autorização
+- [x] Autenticaçêo e Autorizaçêo
 - [x] Sistema de Usuários (ADMIN/EDITOR/VIEWER)
 - [x] Métricas de Pessoas Físicas
 
 ### 🔄 Fase 2 (Em Planejamento)
-- [ ] RF-003: Gestão de Padrinhos
-- [ ] RF-004: Gestão de Afiliados com Aprovação
+- [ ] RF-003: Gestêo de Padrinhos
+- [ ] RF-004: Gestêo de Afiliados com Aprovaçêo
 - **Documentos:**
   - [Arquitetura Completa](arquitetura/fluxo-aprovacao-rf-003-004.md)
   - [Resumo Executivo](arquitetura/RESUMO-EXECUTIVO.md)
@@ -45,7 +45,7 @@
 
 ---
 
-## 📖 Como Usar Esta Documentação
+## 📖 Como Usar Esta Documentaçêo
 
 ### Para Desenvolvedores
 1. **Começando?** Leia [Retomar Rápido](../.ai/RETOMAR-RAPIDO.md)
@@ -53,31 +53,31 @@
 3. **Dúvidas de arquitetura?** Consulte [Arquitetura](arquitetura/)
 
 ### Para Product Owners
-1. **Visão geral?** Leia [PRD](prd.md)
+1. **Visêo geral?** Leia [PRD](prd.md)
 2. **Status do projeto?** Veja [Retomar Rápido](../.ai/RETOMAR-RAPIDO.md)
 3. **Próximos passos?** Consulte [Resumo Executivo](arquitetura/RESUMO-EXECUTIVO.md)
 
 ### Para Stakeholders
 1. **Overview rápido?** Leia [Resumo Executivo](arquitetura/RESUMO-EXECUTIVO.md)
-2. **Cronograma?** Veja seção de cronograma em cada documento de arquitetura
+2. **Cronograma?** Veja seçêo de cronograma em cada documento de arquitetura
 
 ---
 
 ## 🆕 Novidades (02/11/2025)
 
-### Documentação de Arquitetura - RF-003 e RF-004
+### Documentaçêo de Arquitetura - RF-003 e RF-004
 
-Criada análise completa da implementação dos fluxos críticos:
+Criada análise completa da implementaçêo dos fluxos críticos:
 
 **📄 Documento Completo:** `docs/arquitetura/fluxo-aprovacao-rf-003-004.md`
 
 **Conteúdo:**
-- ✅ Diagrama de sequência do fluxo de aprovação
+- ✅ Diagrama de sequência do fluxo de aprovaçêo
 - ✅ Estrutura de arquivos (novos e existentes)
 - ✅ Estratégia de monitoramento e logging (Pino)
 - ✅ Checklist completo de validações
 - ✅ Análise de riscos e mitigações
-- ✅ Implementação detalhada do AfiliadoService
+- ✅ Implementaçêo detalhada do AfiliadoService
 - ✅ Cronograma (10-15 dias úteis)
 
 **📄 Resumo Executivo:** `docs/arquitetura/RESUMO-EXECUTIVO.md`
@@ -93,14 +93,14 @@ Criada análise completa da implementação dos fluxos críticos:
 
 ## 📊 Status do Projeto
 
-### Sistema em Produção
+### Sistema em Produçêo
 - ✅ Dashboard com métricas
 - ✅ CRUD de Pessoas Físicas
 - ✅ Lista de Padrinhos
 - ✅ Lista de Afiliados
-- ✅ Gestão de Códigos de Convite
+- ✅ Gestêo de Códigos de Convite
 - ✅ Sistema de Usuários e Permissões
-- ✅ Anonimização de dados
+- ✅ Anonimizaçêo de dados
 
 ### Dados Atuais
 - **Pessoas Físicas:** 3,616 (3,614 Ativas / 2 Inativas)
@@ -109,16 +109,16 @@ Criada análise completa da implementação dos fluxos críticos:
 - **Afiliados:** 133 (4 Pendentes / 56 Aprovados / 73 Rejeitados)
 - **Códigos:** 1,000 (935 Disponíveis / 65 Usados)
 
-### Próxima Implementação
-**RF-003 e RF-004** - Gestão Completa de Afiliados
+### Próxima Implementaçêo
+**RF-003 e RF-004** - Gestêo Completa de Afiliados
 
 **Estimativa:** 10-15 dias úteis
 
 **Principais Entregas:**
-1. Fluxo de aprovação com transaction ACID
+1. Fluxo de aprovaçêo com transaction ACID
 2. Sistema de logging estruturado (Pino)
 3. Métricas de performance
-4. Aprovação em massa
+4. Aprovaçêo em massa
 5. Export CSV
 
 ---
@@ -127,7 +127,7 @@ Criada análise completa da implementação dos fluxos críticos:
 
 ### Repositório
 - **Código:** `/apps/web/src/`
-- **Documentação:** `/docs/`
+- **Documentaçêo:** `/docs/`
 - **AI Context:** `/.ai/`
 
 ### Ferramentas
@@ -150,7 +150,7 @@ Veja exemplos visuais da interface:
 
 ![Dashboard](../telas/photo_4915851694369868596_w.jpg)
 
-*Screenshots demonstrando a interface do sistema de gestão de convites e afiliados.*
+*Screenshots demonstrando a interface do sistema de gestêo de convites e afiliados.*
 
 ---
 
@@ -162,5 +162,5 @@ Veja exemplos visuais da interface:
 
 ---
 
-**Última Revisão:** 02/11/2025 - 02:00
+**Última Revisêo:** 02/11/2025 - 02:00
 **Status:** ✅ Atualizado

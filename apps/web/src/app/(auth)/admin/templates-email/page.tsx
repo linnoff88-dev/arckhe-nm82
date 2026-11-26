@@ -186,7 +186,7 @@ export default function TemplatesEmailPage() {
                   ))}
                 </div>
                 <div className="text-xs text-gray-500">
-                  Última atualização: {new Date(template.atualizadoEm).toLocaleString('pt-BR')}
+                  Última atualizaçêo: {new Date(template.atualizadoEm).toLocaleString('pt-BR')}
                 </div>
               </div>
             </CardContent>
@@ -194,7 +194,7 @@ export default function TemplatesEmailPage() {
         ))}
       </div>
 
-      {/* Dialog de Edição */}
+      {/* Dialog de Ediçêo */}
       {editando && (
         <Dialog open={!!editando} onOpenChange={() => setEditando(null)}>
           <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto">
@@ -282,7 +282,7 @@ export default function TemplatesEmailPage() {
                   placeholder="Use variáveis no formato {{ nome }}, {{ email }}, etc."
                 />
                 <p className="text-xs text-gray-500 mt-1">
-                  Quebras de linha serão convertidas em &lt;br&gt; no HTML
+                  Quebras de linha serêo convertidas em &lt;br&gt; no HTML
                 </p>
               </div>
 
@@ -313,7 +313,7 @@ export default function TemplatesEmailPage() {
             <DialogHeader>
               <DialogTitle>Preview: {preview.nome}</DialogTitle>
               <DialogDescription>
-                Visualização do template com variáveis de exemplo
+                Visualizaçêo do template com variáveis de exemplo
               </DialogDescription>
             </DialogHeader>
 

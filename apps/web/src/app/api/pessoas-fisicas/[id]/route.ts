@@ -66,14 +66,14 @@ export async function PUT(
     if (convites_enviados !== undefined && convites_usados !== undefined) {
       if (convites_enviados < 0 || convites_usados < 0) {
         return NextResponse.json(
-          { error: 'Valores de convites não podem ser negativos' },
+          { error: 'Valores de convites nêo podem ser negativos' },
           { status: 400 }
         );
       }
 
       if (convites_usados > convites_enviados) {
         return NextResponse.json(
-          { error: 'Convites usados não pode ser maior que enviados' },
+          { error: 'Convites usados nêo pode ser maior que enviados' },
           { status: 400 }
         );
       }
@@ -164,7 +164,7 @@ export async function GET(
 
     if (!pessoa) {
       return NextResponse.json(
-        { error: 'Pessoa não encontrada' },
+        { error: 'Pessoa nêo encontrada' },
         { status: 404 }
       );
     }

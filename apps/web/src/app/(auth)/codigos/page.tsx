@@ -353,7 +353,7 @@ export default function CodigosPage() {
 
             <div className="rounded-md bg-blue-50 p-3">
               <p className="text-sm">
-                Serão gerados <strong>{quantidadeGerar}</strong> códigos únicos
+                Serêo gerados <strong>{quantidadeGerar}</strong> códigos únicos
                 de 8 caracteres (letras e números).
               </p>
             </div>

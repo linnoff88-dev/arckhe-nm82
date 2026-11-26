@@ -3,7 +3,7 @@ import { supabaseAdmin } from '@/lib/supabase';
 
 export async function GET() {
   try {
-    // Buscar pessoas físicas que são padrinhos (têm convites)
+    // Buscar pessoas físicas que sêo padrinhos (têm convites)
     const { data: padrinhos, error } = await supabaseAdmin
       .from('pessoas_fisicas')
       .select('uf')

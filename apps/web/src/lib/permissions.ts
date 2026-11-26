@@ -4,7 +4,7 @@
  * Roles disponíveis:
  * - ADMIN: Acesso total (criar, ler, editar, deletar tudo)
  * - EDITOR: Pode ler e editar dados (exceto gerenciar usuários)
- * - VIEWER: Apenas leitura (não pode editar nada)
+ * - VIEWER: Apenas leitura (nêo pode editar nada)
  */
 
 export type Role = 'ADMIN' | 'EDITOR' | 'VIEWER';
@@ -56,13 +56,13 @@ export function canAccessAdmin(userRoles: string[]): boolean {
 }
 
 /**
- * Retorna mensagem de erro baseada na permissão
+ * Retorna mensagem de erro baseada na permissêo
  */
 export function getPermissionErrorMessage(action: 'edit' | 'delete' | 'create' | 'admin'): string {
   const messages = {
-    edit: 'Você não tem permissão para editar este item',
-    delete: 'Você não tem permissão para deletar este item',
-    create: 'Você não tem permissão para criar novos itens',
+    edit: 'Você nêo tem permissêo para editar este item',
+    delete: 'Você nêo tem permissêo para deletar este item',
+    create: 'Você nêo tem permissêo para criar novos itens',
     admin: 'Apenas administradores podem acessar esta funcionalidade',
   };
   return messages[action];

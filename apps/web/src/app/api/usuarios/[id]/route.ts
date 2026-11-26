@@ -16,7 +16,7 @@ export async function GET(
 
     if (authError || !authUser.user) {
       return NextResponse.json(
-        { error: 'Usuário não encontrado' },
+        { error: 'Usuário nêo encontrado' },
         { status: 404 }
       );
     }

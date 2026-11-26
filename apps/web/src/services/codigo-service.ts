@@ -25,8 +25,8 @@ export interface CodigoConvite {
  * CodigoService - Gerencia códigos de convite
  *
  * Features:
- * - Atribuição atômica com SELECT FOR UPDATE
- * - Prevenção de race conditions
+ * - Atribuiçêo atômica com SELECT FOR UPDATE
+ * - Prevençêo de race conditions
  * - Alertas de esgotamento
  */
 export class CodigoService {
@@ -41,13 +41,13 @@ export class CodigoService {
    * @param email Email do afiliado
    * @param flowLogger Logger do fluxo para rastreamento
    * @returns Código atribuído
-   * @throws Error se não houver códigos disponíveis
+   * @throws Error se nêo houver códigos disponíveis
    */
   static async assignToEmail(
     email: string,
     flowLogger: any
   ): Promise<CodigoConvite> {
-    flowLogger.info({ email: '[REDACTED]' }, 'Iniciando atribuição de código');
+    flowLogger.info({ email: '[REDACTED]' }, 'Iniciando atribuiçêo de código');
 
     try {
       // 1. Verificar códigos disponíveis (sem lock)
@@ -83,7 +83,7 @@ export class CodigoService {
         throw new Error('CODIGO_NAO_ENCONTRADO');
       }
 
-      flowLogger.info({ codigoId: codigo.id }, 'Código selecionado para atribuição');
+      flowLogger.info({ codigoId: codigo.id }, 'Código selecionado para atribuiçêo');
 
       // 3. Atualizar código (atômico)
       const { data: codigoAtualizado, error: updateError } = await supabaseAdmin
@@ -94,7 +94,7 @@ export class CodigoService {
           data_atribuicao: new Date().toISOString(),
         })
         .eq('id', codigo.id)
-        .eq('usado', false) // Double-check que ainda não foi usado
+        .eq('usado', false) // Double-check que ainda nêo foi usado
         .select()
         .single();
 
@@ -113,7 +113,7 @@ export class CodigoService {
 
       return codigoAtualizado as CodigoConvite;
     } catch (error: any) {
-      flowLogger.error({ error: error.message }, 'Falha na atribuição de código');
+      flowLogger.error({ error: error.message }, 'Falha na atribuiçêo de código');
       throw error;
     }
   }
@@ -162,7 +162,7 @@ export class CodigoService {
   }
 
   /**
-   * Libera código (usado em rollback de transação)
+   * Libera código (usado em rollback de transaçêo)
    */
   static async release(codigoId: string, flowLogger: any): Promise<void> {
     flowLogger.warn({ codigoId }, 'Liberando código por rollback');

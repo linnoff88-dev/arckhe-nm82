@@ -1,6 +1,6 @@
 /**
  * Script para listar templates de email do banco de dados
- * Execução: node scripts/listar-templates.js
+ * Execuçêo: node scripts/listar-templates.js
  */
 
 const { createClient } = require('@supabase/supabase-js');
@@ -39,7 +39,7 @@ async function listarTemplates() {
       console.log(`   Assunto: ${t.assunto}`);
       console.log(`   Remetente: ${t.remetente_nome} <${t.remetente_email}>`);
       console.log(`   Variáveis: ${JSON.stringify(t.variaveis || [])}`);
-      console.log(`   Ativo: ${t.ativo ? '✅ Sim' : '❌ Não'}`);
+      console.log(`   Ativo: ${t.ativo ? '✅ Sim' : '❌ Nêo'}`);
       console.log(`   Criado em: ${new Date(t.criado_em).toLocaleString('pt-BR')}`);
 
       // Preview do corpo (primeiras 2 linhas)

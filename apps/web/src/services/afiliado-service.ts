@@ -78,7 +78,7 @@ export class AfiliadoService {
         .single();
 
       if (afiliadoError || !afiliado) {
-        flowLogger.error({ error: afiliadoError }, 'Afiliado não encontrado');
+        flowLogger.error({ error: afiliadoError }, 'Afiliado nêo encontrado');
         throw new Error('AFILIADO_NAO_ENCONTRADO');
       }
 
@@ -226,7 +226,7 @@ export class AfiliadoService {
         throw new Error('AFILIADO_INVALIDO');
       }
 
-      // Nota: Campos data_rejeicao e motivo_rejeicao não existem no banco real
+      // Nota: Campos data_rejeicao e motivo_rejeicao nêo existem no banco real
       // O motivo será registrado apenas no audit log
       await supabaseAdmin
         .from('afiliados')

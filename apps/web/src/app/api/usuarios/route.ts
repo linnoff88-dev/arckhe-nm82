@@ -81,7 +81,7 @@ export async function POST(request: Request) {
     // Validações
     if (!email || !password) {
       return NextResponse.json(
-        { error: 'Email e senha são obrigatórios' },
+        { error: 'Email e senha sêo obrigatórios' },
         { status: 400 }
       );
     }
@@ -134,7 +134,7 @@ export async function POST(request: Request) {
 
     if (rolesError) {
       console.error('Error creating user roles:', rolesError);
-      // Tentar reverter criação do usuário
+      // Tentar reverter criaçêo do usuário
       await supabaseAdmin.auth.admin.deleteUser(authData.user.id);
       return NextResponse.json(
         { error: 'Erro ao criar roles do usuário', details: rolesError.message },

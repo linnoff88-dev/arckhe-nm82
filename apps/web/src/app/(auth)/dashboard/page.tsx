@@ -452,14 +452,14 @@ export default function DashboardPage() {
         </Card>
       </div>
 
-      {/* Gráficos de Pizza - Distribuição por Estado */}
+      {/* Gráficos de Pizza - Distribuiçêo por Estado */}
       <div className="grid gap-4 md:grid-cols-2">
         {/* Afiliados por UF */}
         <Card>
           <CardHeader>
             <CardTitle>Afiliados por Estado (Top 10)</CardTitle>
             <p className="text-sm text-gray-500">
-              Distribuição geográfica dos afiliados
+              Distribuiçêo geográfica dos afiliados
             </p>
           </CardHeader>
           <CardContent>
@@ -499,7 +499,7 @@ export default function DashboardPage() {
               </div>
             ) : (
               <div className="h-[300px] flex items-center justify-center text-gray-500">
-                Sem dados de localização
+                Sem dados de localizaçêo
               </div>
             )}
           </CardContent>
@@ -510,7 +510,7 @@ export default function DashboardPage() {
           <CardHeader>
             <CardTitle>Padrinhos por Estado (Top 10)</CardTitle>
             <p className="text-sm text-gray-500">
-              Distribuição geográfica dos padrinhos
+              Distribuiçêo geográfica dos padrinhos
             </p>
           </CardHeader>
           <CardContent>
@@ -550,7 +550,7 @@ export default function DashboardPage() {
               </div>
             ) : (
               <div className="h-[300px] flex items-center justify-center text-gray-500">
-                Sem dados de localização
+                Sem dados de localizaçêo
               </div>
             )}
           </CardContent>
@@ -562,7 +562,7 @@ export default function DashboardPage() {
         <CardHeader>
           <CardTitle>Últimos Afiliados Cadastrados</CardTitle>
           <p className="text-sm text-gray-500">
-            Últimos 10 afiliados com informações de padrinho e localização
+            Últimos 10 afiliados com informações de padrinho e localizaçêo
           </p>
         </CardHeader>
         <CardContent>
@@ -574,7 +574,7 @@ export default function DashboardPage() {
                 <thead className="border-b">
                   <tr className="text-left">
                     <th className="pb-2 font-medium text-gray-700">Afiliado</th>
-                    <th className="pb-2 font-medium text-gray-700">Localização</th>
+                    <th className="pb-2 font-medium text-gray-700">Localizaçêo</th>
                     <th className="pb-2 font-medium text-gray-700">Data Cadastro</th>
                     <th className="pb-2 font-medium text-gray-700">Padrinho</th>
                     <th className="pb-2 font-medium text-gray-700">Últ. Pag. Padrinho</th>
