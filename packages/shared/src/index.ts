@@ -11,7 +11,7 @@ export type {
   Role,
   AfiliadoStatus,
   TipoNotificacao,
-} from '@nm82/database';
+} from '@arckhe-nm82/database';
 
 // Common API response types
 export interface ApiResponse<T = unknown> {

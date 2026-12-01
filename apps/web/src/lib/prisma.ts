@@ -1,3 +1,3 @@
-import { prisma } from '@nm82/database';
+import { prisma } from '@arckhe-nm82/database';
 
 export { prisma };

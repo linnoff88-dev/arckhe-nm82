@@ -1,5 +1,5 @@
 {
-  "name": "@nm82/web",
+  "name": "@arckhe-nm82/web",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -34,9 +34,9 @@
     "zustand": "^4.5.0"
   },
   "devDependencies": {
-    "@nm82/config": "*",
-    "@nm82/database": "*",
-    "@nm82/shared": "*",
+    "@arckhe-nm82/config": "*",
+    "@arckhe-nm82/database": "*",
+    "@arckhe-nm82/shared": "*",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",

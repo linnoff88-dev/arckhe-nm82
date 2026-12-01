@@ -1,6 +1,8 @@
-ï»¿# Sistema de GestêÂ£o de Convites e Afiliados
+[![arckhe-nm82 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-nm82/)
 
-Sistema completo para gerenciamento de convites, afiliados e cêÂ³digos promocionais.
+# Sistema de Gestão de Convites e Afiliados
+
+Sistema completo para gerenciamento de convites, afiliados e códigos promocionais.
 
 ## Tecnologias
 
@@ -8,7 +10,7 @@ Sistema completo para gerenciamento de convites, afiliados e cêÂ³digos prom
 - **Linguagem**: TypeScript
 - **Banco de Dados**: PostgreSQL (Supabase)
 - **ORM**: Prisma
-- **AutenticaêÂ§êÂ£o**: NextAuth.js
+- **Autenticação**: NextAuth.js
 - **UI**: React + Tailwind CSS + Radix UI
 - **Monorepo**: Turborepo
 
@@ -16,37 +18,37 @@ Sistema completo para gerenciamento de convites, afiliados e cêÂ³digos prom
 
 ```
 Convites/
-ê¢âÅê¢ââ¬ê¢ââ¬ apps/
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ web/              # AplicaêÂ§êÂ£o Next.js principal
-ê¢âÅê¢ââ¬ê¢ââ¬ packages/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ database/         # Prisma schema e migraêÂ§êÂµes
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ ui/              # Componentes compartilhados
-ê¢âÅê¢ââ¬ê¢ââ¬ scripts/             # Scripts utilitêÂ¡rios
-ê¢ââê¢ââ¬ê¢ââ¬ docs/               # DocumentaêÂ§êÂ£o
+├── apps/
+│   └── web/              # Aplicação Next.js principal
+├── packages/
+│   ├── database/         # Prisma schema e migrações
+│   └── ui/              # Componentes compartilhados
+├── scripts/             # Scripts utilitários
+└── docs/               # Documentação
 ```
 
-## ConfiguraêÂ§êÂ£o Inicial
+## Configuração Inicial
 
-### 1. PrêÂ©-requisitos
+### 1. Pré-requisitos
 
 - Node.js 18+ e npm
 - Conta no Supabase (gratuita)
 - Git
 
-### 2. Clone o repositêÂ³rio
+### 2. Clone o repositório
 
 ```bash
 git clone <seu-repositorio>
 cd Convites
 ```
 
-### 3. Instale as dependêÂªncias
+### 3. Instale as dependências
 
 ```bash
 npm install
 ```
 
-### 4. Configure as variêÂ¡veis de ambiente
+### 4. Configure as variáveis de ambiente
 
 #### 4.1. Configure o banco de dados
 
@@ -62,7 +64,7 @@ Edite `packages/database/.env` e configure:
 DATABASE_URL="postgresql://..."  # Sua connection string do Supabase
 ```
 
-#### 4.2. Configure a aplicaêÂ§êÂ£o web
+#### 4.2. Configure a aplicação web
 
 ```bash
 cp apps/web/.env.example apps/web/.env
@@ -86,7 +88,7 @@ NEXT_PUBLIC_APP_URL="http://localhost:3000"
 
 ### 5. Configure o banco de dados
 
-Execute as migraêÂ§êÂµes do Prisma:
+Execute as migrações do Prisma:
 
 ```bash
 cd packages/database
@@ -102,7 +104,7 @@ Volte para a raiz e execute:
 npm run dev
 ```
 
-A aplicaêÂ§êÂ£o estarêÂ¡ disponêÂ­vel em `http://localhost:3000`
+A aplicação estará disponível em `http://localhost:3000`
 
 ## Screenshots das Telas
 
@@ -112,27 +114,27 @@ Veja exemplos visuais do sistema:
 
 ![Dashboard](./telas/photo_4915851694369868596_w.jpg)
 
-*Screenshots demonstrando a interface do sistema de gestêÂ£o de convites e afiliados.*
+*Screenshots demonstrando a interface do sistema de gestão de convites e afiliados.*
 
-## Scripts DisponêÂ­veis
+## Scripts Disponíveis
 
 ```bash
 npm run dev          # Inicia o servidor de desenvolvimento
-npm run build        # Build de produêÂ§êÂ£o
-npm run start        # Inicia o servidor de produêÂ§êÂ£o
+npm run build        # Build de produção
+npm run start        # Inicia o servidor de produção
 npm run lint         # Executa o linter
 ```
 
-## SeguranêÂ§a
+## Segurança
 
-### Arquivos que NêÆO devem ser commitados
+### Arquivos que NÃO devem ser commitados
 
-Os seguintes arquivos/diretêÂ³rios estêÂ£o protegidos pelo `.gitignore`:
+Os seguintes arquivos/diretórios estão protegidos pelo `.gitignore`:
 
-- `reais/` - Dados sensêÂ­veis reais
+- `reais/` - Dados sensíveis reais
 - `.env` e `.env.local` - Credenciais
 - `*.db` e `*.sqlite` - Bancos de dados locais
-- `node_modules/` - DependêÂªncias
+- `node_modules/` - Dependências
 
 ### Gerando Secrets
 
@@ -146,36 +148,32 @@ openssl rand -base64 32
 
 1. Acesse [https://app.supabase.com](https://app.supabase.com)
 2. Selecione seu projeto
-3. VêÂ¡ em **Settings** ê¢â â **API**
+3. Vá em **Settings** → **API**
 4. Copie:
-   - **URL** ê¢â â `NEXT_PUBLIC_SUPABASE_URL`
-   - **anon/public key** ê¢â â `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-   - **service_role key** ê¢â â `SUPABASE_SERVICE_ROLE_KEY` (ê¢Å¡Â ê¯Â¸Â Mantenha secreto!)
+   - **URL** → `NEXT_PUBLIC_SUPABASE_URL`
+   - **anon/public key** → `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+   - **service_role key** → `SUPABASE_SERVICE_ROLE_KEY` (⚠️ Mantenha secreto!)
 
 ## Database Connection String
 
 Para obter a connection string do Supabase:
 
-1. Acesse **Settings** ê¢â â **Database**
-2. Escolha **Connection Pooling** (recomendado para produêÂ§êÂ£o)
+1. Acesse **Settings** → **Database**
+2. Escolha **Connection Pooling** (recomendado para produção)
 3. Modo: **Transaction**
-4. Copie a URI que comeêÂ§a com `postgresql://`
+4. Copie a URI que começa com `postgresql://`
 
 ## Contribuindo
 
 1. Nunca commite arquivos `.env`
-2. Nunca commite dados sensêÂ­veis
-3. Use o arquivo `.env.example` como referêÂªncia
+2. Nunca commite dados sensíveis
+3. Use o arquivo `.env.example` como referência
 4. Mantenha as credenciais seguras
 
-## LicenêÂ§a
+## Licença
 
-[Especifique sua licenêÂ§a aqui]
+[Especifique sua licença aqui]
 
 ## Suporte
 
-Para dêÂºvidas ou problemas, abra uma issue no repositêÂ³rio.
-
----
-
-Projeto  - ARCKHÉe
+Para dúvidas ou problemas, abra uma issue no repositório.

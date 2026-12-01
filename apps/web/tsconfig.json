@@ -20,9 +20,9 @@
     ],
     "paths": {
       "@/*": ["./src/*"],
-      "@nm82/database": ["../../packages/database/src"],
-      "@nm82/shared": ["../../packages/shared/src"],
-      "@nm82/config": ["../../packages/config/src"]
+      "@arckhe-nm82/database": ["../../packages/database/src"],
+      "@arckhe-nm82/shared": ["../../packages/shared/src"],
+      "@arckhe-nm82/config": ["../../packages/config/src"]
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],

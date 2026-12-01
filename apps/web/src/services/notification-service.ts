@@ -3,7 +3,7 @@
  * Handles in-app notifications
  */
 
-import { TipoNotificacao, Prisma } from '@nm82/database';
+import { TipoNotificacao, Prisma } from '@arckhe-nm82/database';
 
 interface CreateNotificationData {
   userId: string;
