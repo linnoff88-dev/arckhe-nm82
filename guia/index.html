@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-nm82 — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-nm82/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-nm82</h1><p>Sistema completo para gerenciamento de convites, afiliados e códigos promocionais.</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-nm82/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-nm82/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-nm82 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-nm82/)</p>
+<h1>Sistema de Gestão de Convites e Afiliados</h1>
+<p>Sistema completo para gerenciamento de convites, afiliados e códigos promocionais.</p>
+<h2>Tecnologias</h2>
+<ul>
+<li><strong>Framework</strong>: Next.js 14 (App Router)</li>
+<li><strong>Linguagem</strong>: TypeScript</li>
+<li><strong>Banco de Dados</strong>: PostgreSQL (Supabase)</li>
+<li><strong>ORM</strong>: Prisma</li>
+<li><strong>Autenticação</strong>: NextAuth.js</li>
+<li><strong>UI</strong>: React + Tailwind CSS + Radix UI</li>
+<li><strong>Monorepo</strong>: Turborepo</li>
+</ul>
+<h2>Estrutura do Projeto</h2>
+<pre>
+Convites/
+├── apps/
+│   └── web/              # Aplicação Next.js principal
+├── packages/
+│   ├── database/         # Prisma schema e migrações
+│   └── ui/              # Componentes compartilhados
+├── scripts/             # Scripts utilitários
+└── docs/               # Documentação
+</pre>
+<h2>Configuração Inicial</h2>
+<h3>1. Pré-requisitos</h3>
+<ul>
+<li>Node.js 18+ e npm</li>
+<li>Conta no Supabase (gratuita)</li>
+<li>Git</li>
+</ul>
+<h3>2. Clone o repositório</h3>
+<pre>
+git clone &lt;seu-repositorio&gt;
+cd Convites
+</pre>
+<h3>3. Instale as dependências</h3>
+<pre>
+npm install
+</pre>
+<h3>4. Configure as variáveis de ambiente</h3>
+<h3>4.1. Configure o banco de dados</h3>
+<p>Copie o arquivo de exemplo e configure suas credenciais:</p>
+<pre>
+cp packages/database/.env.example packages/database/.env
+</pre>
+<p>Edite <code>packages/database/.env</code> e configure:</p>
+<pre>
+DATABASE_URL=&quot;postgresql://...&quot;  # Sua connection string do Supabase
+</pre>
+<h3>4.2. Configure a aplicação web</h3>
+<pre>
+cp apps/web/.env.example apps/web/.env
+</pre>
+<p>Edite <code>apps/web/.env</code> e configure:</p>
+<pre>
+# Supabase (obtenha em: https://app.supabase.com/project/YOUR_PROJECT/settings/api)
+NEXT_PUBLIC_SUPABASE_URL=&quot;https://seu-projeto.supabase.co&quot;
+NEXT_PUBLIC_SUPABASE_ANON_KEY=&quot;sua-anon-key&quot;
+SUPABASE_SERVICE_ROLE_KEY=&quot;sua-service-role-key&quot;
+
+# NextAuth Secret (gere com: openssl rand -base64 32)
+NEXTAUTH_SECRET=&quot;seu-secret-gerado&quot;
+
+# URLs
+NEXTAUTH_URL=&quot;http://localhost:3000&quot;
+NEXT_PUBLIC_APP_URL=&quot;http://localhost:3000&quot;
+</pre>
+<h3>5. Configure o banco de dados</h3>
+<p>Execute as migrações do Prisma:</p>
+<pre>
+cd packages/database
+npx prisma migrate deploy
+npx prisma generate
+</pre>
+<h3>6. Execute o projeto</h3>
+<p>Volte para a raiz e execute:</p>
+<pre>
+npm run dev
+</pre>
+<p>A aplicação estará disponível em <code>http://localhost:3000</code></p>
+<h2>Screenshots das Telas</h2>
+<p>Veja exemplos visuais do sistema:</p>
+<p>!<a href="./telas/photo_4918103494183553796_x.jpg">Tela do Sistema</a></p>
+<p>!<a href="./telas/photo_4915851694369868596_w.jpg">Dashboard</a></p>
+<p>*Screenshots demonstrando a interface do sistema de gestão de convites e afiliados.*</p>
+<h2>Scripts Disponíveis</h2>
+<pre>
+npm run dev          # Inicia o servidor de desenvolvimento
+npm run build        # Build de produção
+npm run start        # Inicia o servidor de produção
+npm run lint         # Executa o linter
+</pre>
+<h2>Segurança</h2>
+<h3>Arquivos que NÃO devem ser commitados</h3>
+<p>Os seguintes arquivos/diretórios estão protegidos pelo <code>.gitignore</code>:</p>
+<ul>
+<li><code>reais/</code> - Dados sensíveis reais</li>
+<li><code>.env</code> e <code>.env.local</code> - Credenciais</li>
+<li><code>*.db</code> e <code>*.sqlite</code> - Bancos de dados locais</li>
+<li><code>node_modules/</code> - Dependências</li>
+</ul>
+<h3>Gerando Secrets</h3>
+<p>Para gerar um <code>NEXTAUTH_SECRET</code> seguro:</p>
+<pre>
+openssl rand -base64 32
+</pre>
+<h2>Obtendo Credenciais do Supabase</h2>
+<p>1. Acesse <a href="https://app.supabase.com">https://app.supabase.com</a></p>
+<p>2. Selecione seu projeto</p>
+<p>3. Vá em <strong>Settings</strong> → <strong>API</strong></p>
+<p>4. Copie:</p>
+<ul>
+<li><strong>URL</strong> → <code>NEXT_PUBLIC_SUPABASE_URL</code></li>
+<li><strong>anon/public key</strong> → <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code></li>
+<li><strong>service_role key</strong> → <code>SUPABASE_SERVICE_ROLE_KEY</code> (⚠️ Mantenha secreto!)</li>
+</ul>
+<h2>Database Connection String</h2>
+<p>Para obter a connection string do Supabase:</p>
+<p>1. Acesse <strong>Settings</strong> → <strong>Database</strong></p>
+<p>2. Escolha <strong>Connection Pooling</strong> (recomendado para produção)</p>
+<p>3. Modo: <strong>Transaction</strong></p>
+<p>4. Copie a URI que começa com <code>postgresql://</code></p>
+<h2>Contribuindo</h2>
+<p>1. Nunca commite arquivos <code>.env</code></p>
+<p>2. Nunca commite dados sensíveis</p>
+<p>3. Use o arquivo <code>.env.example</code> como referência</p>
+<p>4. Mantenha as credenciais seguras</p>
+<h2>Licença</h2>
+<p>[Especifique sua licença aqui]</p>
+<h2>Suporte</h2>
+<p>Para dúvidas ou problemas, abra uma issue no repositório.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-nm82">arckhe-nm82</a></div>
+</body>
+</html>
