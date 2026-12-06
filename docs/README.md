@@ -16,8 +16,8 @@
 - [**Resumo Executivo**](arquitetura/RESUMO-EXECUTIVO.md) ⭐ NOVO
 
 ### 🔧 Guias de Desenvolvimento
-- [Retomar Rápido](https://linnoff88-dev.github.io/arckhe-nm82/) - Como iniciar após pausa
-- [Sessêo 02/11/2025](https://linnoff88-dev.github.io/arckhe-nm82/) - Documentaçêo da sessêo atual
+- [Retomar Rápido](https://linnoff88-dev.github.io/arckhe-nm82/guia/) - Como iniciar após pausa
+- [Sessêo 02/11/2025](https://linnoff88-dev.github.io/arckhe-nm82/guia/) - Documentaçêo da sessêo atual
 
 ---
 
@@ -48,13 +48,13 @@
 ## 📖 Como Usar Esta Documentaçêo
 
 ### Para Desenvolvedores
-1. **Começando?** Leia [Retomar Rápido](https://linnoff88-dev.github.io/arckhe-nm82/)
+1. **Começando?** Leia [Retomar Rápido](https://linnoff88-dev.github.io/arckhe-nm82/guia/)
 2. **Implementando feature?** Veja [Requisitos Funcionais](prd/requisitos-funcionais.md)
 3. **Dúvidas de arquitetura?** Consulte [Arquitetura](arquitetura/)
 
 ### Para Product Owners
 1. **Visêo geral?** Leia [PRD](prd.md)
-2. **Status do projeto?** Veja [Retomar Rápido](https://linnoff88-dev.github.io/arckhe-nm82/)
+2. **Status do projeto?** Veja [Retomar Rápido](https://linnoff88-dev.github.io/arckhe-nm82/guia/)
 3. **Próximos passos?** Consulte [Resumo Executivo](arquitetura/RESUMO-EXECUTIVO.md)
 
 ### Para Stakeholders

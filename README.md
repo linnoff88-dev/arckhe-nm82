@@ -1,4 +1,4 @@
-[![arckhe-nm82 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-nm82/)
+[![arckhe-nm82 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-nm82/guia/)
 
 # Sistema de Gestão de Convites e Afiliados
 
